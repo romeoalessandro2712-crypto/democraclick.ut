@@ -9,6 +9,36 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-03-decreto-ex-ilva',
+    date: '2026-12-03',
+    area: { it: 'Lavoro e industria', en: 'Work and industry' },
+    title: {
+      it: 'Decreto per i lavoratori dell’ex Ilva, sì della Camera con modifiche: il testo torna al Senato',
+      en: 'Decree for former Ilva workers passes the Chamber with changes: the text goes back to the Senate',
+    },
+    summary: {
+      it: 'Nella seduta del 2 dicembre la Camera ha approvato il disegno di legge di conversione del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell’ex ILVA e dell’indotto e per il rilancio industriale del territorio (C. 3199); il provvedimento passa ora nuovamente all’esame del Senato. Secondo ANSA, i voti sono stati 129 a favore, 39 contrari e 44 astenuti. Secondo AGI, il decreto è stato approvato con modifiche dalla Camera e deve essere convertito entro il 15 dicembre.',
+      en: 'At its 2 December sitting the Chamber of Deputies approved the bill converting decree-law no. 185 of 16 October 2026, on urgent measures to support former ILVA workers and the supply chain and for the industrial relaunch of the area (C. 3199); the measure now goes back to the Senate. According to ANSA, the vote was 129 in favour, 39 against and 44 abstentions. According to AGI, the decree was approved with changes by the Chamber and must be converted by 15 December.',
+    },
+    points: [
+      { it: 'Secondo ANSA, il decreto prevede un trattamento di integrazione al reddito per il periodo 1 ottobre 2026 – 30 giugno 2027.', en: 'According to ANSA, the decree provides an income-support payment for the period 1 October 2026 – 30 June 2027.' },
+      { it: 'Secondo ANSA, il decreto autorizza una spesa massima di 15 milioni di euro per il 2026 e di 30 milioni di euro per il 2027 a favore di Acciaierie d’Italia S.p.A. per integrare la retribuzione dei lavoratori in cassa integrazione straordinaria.', en: 'According to ANSA, the decree authorises up to 15 million euro for 2026 and 30 million euro for 2027 for Acciaierie d’Italia S.p.A. to top up the pay of workers on extraordinary wage-guarantee schemes (cassa integrazione straordinaria).' },
+      { it: 'Secondo Adnkronos (27/11), il Senato aveva dato il primo via libera al decreto con un voto di fiducia.', en: 'According to Adnkronos (27/11), the Senate had given the decree its first approval with a confidence vote.' },
+      { it: 'Secondo AGI, il decreto sull’ex Ilva è uno dei sei decreti da convertire entro fine anno insieme alla legge di bilancio, attesa nell’Aula della Camera il 18 dicembre.', en: 'According to AGI, the former Ilva decree is one of six decrees to be converted by the end of the year alongside the budget law, expected on the Chamber floor on 18 December.' },
+    ],
+    question: {
+      it: 'Secondo te, quali misure servono per sostenere i lavoratori dell’ex Ilva e dell’indotto e il rilancio industriale del territorio?',
+      en: 'In your view, what measures are needed to support former Ilva workers and the supply chain, and the industrial relaunch of the area?',
+    },
+    links: [
+      { label: { it: 'Camera dei deputati: approvato decreto lavoratori ex Ilva (2/12)', en: 'Chamber of Deputies: former Ilva workers decree approved (2/12, in Italian)' }, host: 'comunicazione.camera.it', url: 'https://comunicazione.camera.it/archivio-prima-pagina/19-64699' },
+      { label: { it: 'ANSA: via libera della Camera al decreto per i lavoratori ex Ilva (2/12)', en: 'ANSA: Chamber approves the decree for former Ilva workers (2/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/politica/2026/12/02/via-libera-della-camera-al-decreto-per-i-lavoratori-ex-ilva_5f4dd68e-8591-4c62-984e-a8193fabe16a.html' },
+      { label: { it: 'AGI: manovra e decreti, Parlamento a rischio ferie di Natale (3/12)', en: 'AGI: budget and decrees, Parliament’s Christmas break at risk (3/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/politica/news/2026-12-03/manovra-decreti-parlamento-natale-capodanno-calendario-40281754/' },
+      { label: { it: 'Adnkronos: Parlamento sotto pressione, lo sprint di fine anno (27/11)', en: 'Adnkronos: Parliament under pressure, the year-end sprint (27/11, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/politica/parlamento-manovra-decreti-legge-ingorgo_5IShlQO38yWI3am3bXcp1p' },
+    ],
+    checked: '2026-12-03',
+  },
+  {
     id: '2026-11-28-decreto-scuola',
     date: '2026-11-28',
     area: { it: 'Scuola', en: 'Schools' },

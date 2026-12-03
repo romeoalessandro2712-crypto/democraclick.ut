@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-03', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sull’approvazione alla Camera, con modifiche, del decreto per i lavoratori dell’ex Ilva (2 dicembre), dalle fonti Camera dei deputati e ANSA del 2 dicembre, AGI del 3 dicembre e Adnkronos del 27 novembre. Sondaggi invariati: nessuna nuova Supermedia verificabile su due fonti approvate.',
+      en: 'New topic of the day on the Chamber’s approval, with changes, of the decree for former Ilva workers (2 December), from Chamber of Deputies and ANSA reports of 2 December, AGI of 3 December and Adnkronos of 27 November. Polls unchanged: no new Supermedia verifiable on two approved sources.',
+    },
+    link: `${REPORTS}2026-12-03.md`,
+  },
+  {
     date: '2026-11-28', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sull’approvazione definitiva del decreto scuola alla Camera (26 novembre), dalle fonti Camera dei deputati, ANSA e Adnkronos del 26 novembre. Sondaggi invariati: la Supermedia del 26 novembre (AGI) resta non pubblicata in attesa di verifica.',
