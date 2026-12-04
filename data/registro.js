@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-04', kind: 'aggiornamento',
+    text: {
+      it: 'Sondaggi aggiornati alla Supermedia YouTrend/Agi del 3 dicembre (sondaggi dal 19 novembre al 2 dicembre), pubblicata da AGI il 3 dicembre: le variazioni sono rispetto alla Supermedia del 19 novembre già sul sito. Nuovo tema del giorno sul primo pacchetto di 20 emendamenti del governo alla legge di bilancio, dalle fonti ANSA, AGI e Adnkronos del 3 dicembre.',
+      en: 'Polls updated to the YouTrend/Agi Supermedia of 3 December (polls from 19 November to 2 December), published by AGI on 3 December: changes are from the 19 November Supermedia already on the site. New topic of the day on the government’s first package of 20 amendments to the budget law, from ANSA, AGI and Adnkronos reports of 3 December.',
+    },
+    link: `${REPORTS}2026-12-04.md`,
+  },
+  {
     date: '2026-12-03', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sull’approvazione alla Camera, con modifiche, del decreto per i lavoratori dell’ex Ilva (2 dicembre), dalle fonti Camera dei deputati e ANSA del 2 dicembre, AGI del 3 dicembre e Adnkronos del 27 novembre. Sondaggi invariati: nessuna nuova Supermedia verificabile su due fonti approvate.',

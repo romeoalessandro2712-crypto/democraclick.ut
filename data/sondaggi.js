@@ -1,43 +1,43 @@
 // data/sondaggi.js — voting intentions for the next Italian general election.
 // Figures exactly as published by the Supermedia YouTrend/Agi (a weighted average of polls),
-// data as of 19 November 2026, published 20 November 2026. Collected by Claude via web search
-// on 20 November 2026. Update this file (or point TUNE.polls.feed at a JSON with the same shape)
-// when a new Supermedia comes out.
+// weighting of 3 December 2026 (polls 19/11–2/12), as published by AGI on 3 December 2026.
+// Collected by the daily automatic run on 4 December 2026 (two independent reads of the AGI page).
+// Update this file (or point TUNE.polls.feed at a JSON with the same shape) when a new Supermedia comes out.
 
 export const POLL = {
   source: {
     name: 'Supermedia YouTrend/Agi',
-    dataDate: '2026-11-19',
-    published: '2026-11-20',
-    window: { from: '2026-11-05', to: '2026-11-18' }, // "sondaggi realizzati dal 5 al 18 novembre"
+    dataDate: '2026-12-03',
+    published: '2026-12-03',
+    window: { from: '2026-11-19', to: '2026-12-02' }, // "sondaggi realizzati dal 19 novembre al 2 dicembre", ponderazione del 3 dicembre
     method: {
       it: 'Media ponderata dei sondaggi nazionali sulle intenzioni di voto, pesati per ampiezza del campione, data di realizzazione e metodo di raccolta.',
       en: 'Weighted average of national voting-intention polls, weighted by sample size, fieldwork date and data-collection method.',
     },
     // institutes and the publication dates of their polls, as listed by the source
-    institutes: [['Eumetra', '12/11'], ['Ixè', '11/11'], ['Noto', '5/11'], ['Only Numbers', '6/11, 12/11'], ['SWG', '9/11, 16/11'], ['YouTrend', '11/11, 17/11']],
+    institutes: [['Eumetra', '26/11'], ['Ipsos', '28/11'], ['Noto', '19/11'], ['Only Numbers', '27/11, 1/12'], ['Piepoli', '25/11'], ['SWG', '23/11, 30/11'], ['YouTrend', '25/11, 2/12']],
     links: [
-      ['Supermedia YouTrend/Agi, 19/11/2026 (Agenzia Giornalistica Opinione)', 'https://www.agenziagiornalisticaopinione.it/lancio-dagenzia/supermedia-youtrend-agi-intenzioni-di-voto-19-11-2026-fdi-278-pd-205-m5s-128-fi-71-fn-65-avs-62-lega-56/'],
-      ['YouTrend: Supermedia', 'https://www.youtrend.it/2026/11/02/supermedia-youtrend-agi-fdi-sale-al-279-cala-futuro-nazionale/'],
+      ['AGI: Supermedia del 3 dicembre 2026, il Campo largo allunga nei sondaggi', 'https://www.agi.it/politica/news/2026-12-03/supermedia-sondaggi-40287882/'],
     ],
   },
   // id matches data/partiti.js where the party has a card; others get a monogram
   parties: [
-    { id: 'fdi', label: 'FdI', pct: 27.8, delta: -0.1 },
-    { id: 'pd', label: 'PD', pct: 20.5, delta: 0.3 },
-    { id: 'm5s', label: 'M5S', pct: 12.8, delta: -0.3 },
-    { id: 'fi', label: 'FI', pct: 7.1, delta: 0.1 },
-    { id: 'fn', label: 'FN', pct: 6.5, delta: -0.4 },
-    { id: 'avs', label: 'AVS', pct: 6.2, delta: -0.1 },
-    { id: 'lega', label: 'Lega', pct: 5.6, delta: -0.1 },
-    { id: 'azione', label: 'Azione', pct: 3.2, delta: 0 },
-    { id: 'iv', label: 'IV', pct: 2.4, delta: 0.1 },
-    { id: 'piueuropa', label: '+E', pct: 1.2, delta: -0.3 },
-    { id: 'nm', label: 'NM', name: 'Noi Moderati', pct: 1.0, delta: 0 },
-    // "SCN" in the Supermedia; AGI's 12/11 Supermedia names Sud chiama Nord in the centre-right
-    { id: 'scn', label: 'SCN', name: 'Sud chiama Nord', pct: 1.0, delta: null },
+    { id: 'fdi', label: 'FdI', pct: 27.5, delta: -0.3 },
+    { id: 'pd', label: 'PD', pct: 20.2, delta: -0.3 },
+    { id: 'm5s', label: 'M5S', pct: 13.4, delta: 0.6 },
+    { id: 'fi', label: 'FI', pct: 7.0, delta: -0.1 },
+    { id: 'fn', label: 'FN', pct: 6.5, delta: 0 },
+    { id: 'avs', label: 'AVS', pct: 6.3, delta: 0.1 },
+    { id: 'lega', label: 'Lega', pct: 5.4, delta: -0.2 },
+    { id: 'azione', label: 'Azione', pct: 3.4, delta: 0.2 },
+    { id: 'iv', label: 'IV', pct: 2.3, delta: -0.1 },
+    { id: 'piueuropa', label: '+E', pct: 1.3, delta: 0.1 },
+    { id: 'nm', label: 'NM', name: 'Noi Moderati', pct: 1.1, delta: 0.1 },
+    // Not in the 3/12 list: AGI writes that Sud chiama Nord "scompare" this week, having fallen below 1%,
+    // and that its 0,9% still counts toward the centre-right coalition total. No change is published (delta null).
+    { id: 'scn', label: 'SCN', name: 'Sud chiama Nord', pct: 0.9, delta: null },
   ],
-  deltaNote: { it: 'Variazione rispetto alla Supermedia del 5 novembre.', en: 'Change from the 5 November Supermedia.' },
+  deltaNote: { it: 'Variazione rispetto alla Supermedia del 19 novembre.', en: 'Change from the 19 November Supermedia.' },
 };
 
 // Coalition make-up as listed by Euromedia Research for PiazzaPulita (La7), data of 11/11/2026.
@@ -67,25 +67,25 @@ export const LAW = {
   ],
 };
 
-// Coalition figures published WITH the Supermedia of 19/11/2026 (as reported by Lettera43, 19/11).
-// They are the Supermedia's own coalition estimates, not sums: the campo largo figure (44,7) is higher
-// than the sum of its listed parties (43,1) because, according to AGI, the coalition also includes
-// minor lists (e.g. Progetto Civico, Avanti-PSI) whose make-up is still being defined.
+// Coalition figures published WITH the Supermedia of 3/12/2026 (AGI, 3/12): the Supermedia's own coalition
+// estimates, not sums. AGI also lists Futuro Nazionale 6,5 (=) and "Centro" 3,4 (+0,2) as separate lines.
+// Changes are versus the 19/11 Supermedia. The Supermedia also lists, under "Altri", a line "Campo largo"
+// 1,5 (-0,1) (minor lists of the coalition): not shown as a party row, see report 2026-12-04.
 export const COALITIONS = {
-  date: '2026-11-19',
-  cl: { label: { it: 'Campo largo', en: 'Campo largo (broad centre-left)' }, pct: 44.7, delta: -0.3, members: ['pd', 'm5s', 'avs', 'iv', 'piueuropa'] },
-  cd: { label: { it: 'Centrodestra', en: 'Centre-right' }, pct: 42.5, delta: null, members: ['fdi', 'fi', 'lega', 'nm', 'scn'] },
+  date: '2026-12-03',
+  cl: { label: { it: 'Campo largo', en: 'Campo largo (broad centre-left)' }, pct: 45.0, delta: 0.3, members: ['pd', 'm5s', 'avs', 'iv', 'piueuropa'] },
+  cd: { label: { it: 'Centrodestra', en: 'Centre-right' }, pct: 41.9, delta: -0.6, members: ['fdi', 'fi', 'lega', 'nm', 'scn'] },
   def: {
     it: 'Campo largo è il nome giornalistico dell’alleanza di centrosinistra. Nella Supermedia comprende PD, Movimento 5 Stelle, AVS e liste minori; secondo AGI l’organizzazione e le alleanze di alcune liste minori sono ancora in via di definizione. Le schede di composizione qui sotto seguono Euromedia Research (dati all’11/11), che vi include anche Italia Viva e +Europa.',
     en: '“Campo largo” (broad field) is the press name for the centre-left alliance. In the Supermedia it includes the PD, the Five Star Movement, AVS and minor lists; according to AGI the organisation and alliances of some minor lists are still being defined. The make-up below follows Euromedia Research (data of 11/11), which also includes Italia Viva and +Europa.',
   },
   links: [
-    ['Lettera43: la Supermedia del 19 novembre, campo largo avanti di due punti', 'https://www.lettera43.it/sondaggi-politici-supermedia-19-novembre-campo-largo-avanti-due-punti-centrodestra/'],
+    ['AGI: Supermedia del 3 dicembre 2026 (coalizioni)', 'https://www.agi.it/politica/news/2026-12-03/supermedia-sondaggi-40287882/'],
     ['AGI: Supermedia del 29 ottobre (composizione del campo largo, liste minori, PLD)', 'https://www.agi.it/politica/news/2026-10-29/supermedia-pari-centrodestra-centrosinistra-vannacci-scende-39764231/'],
   ],
 };
 
-// Parties used in the simulations that the 19/11 Supermedia does not report. pct: null = no figure
+// Parties used in the simulations that the 3/12 Supermedia does not report. pct: null = no figure
 // (never replaced by a guess). PLD = Partito Liberaldemocratico: last Supermedia figure we found is
 // 1,3% on 29/10, and AGI reports rumours of it joining the centre-right; neither is used here.
 export const EXTRA = [{ id: 'pld', label: 'PLD', name: 'Partito Liberaldemocratico', pct: null }];

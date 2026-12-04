@@ -9,6 +9,37 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-04-manovra-emendamenti-governo',
+    date: '2026-12-04',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Manovra, il governo presenta in commissione Bilancio un primo pacchetto di 20 emendamenti',
+      en: 'Budget: the government tables a first package of 20 amendments in the Budget Committee',
+    },
+    summary: {
+      it: 'Il 3 dicembre il governo ha depositato nella commissione Bilancio della Camera, che ha avviato l’esame degli emendamenti alla legge di bilancio, un primo pacchetto di 20 emendamenti (ANSA, AGI, Adnkronos). Secondo ANSA e Adnkronos, tra le misure c’è un nuovo fondo per rafforzare le Forze armate contro le minacce ibride, con 226 milioni di euro nel 2027 e 299 milioni nel 2028. Secondo ANSA, AGI e Adnkronos, un emendamento destina 31,7 milioni di euro alla presidenza italiana del Consiglio dell’Unione europea; secondo Adnkronos, 14,4 milioni per il 2027 e 17,3 milioni per il 2028.',
+      en: 'On 3 December the government tabled a first package of 20 amendments in the Chamber of Deputies’ Budget Committee, which has started examining amendments to the budget law (ANSA, AGI, Adnkronos). According to ANSA and Adnkronos, the measures include a new fund to strengthen the Armed Forces against hybrid threats, with 226 million euro in 2027 and 299 million in 2028. According to ANSA, AGI and Adnkronos, one amendment allocates 31.7 million euro to Italy’s presidency of the Council of the European Union; according to Adnkronos, 14.4 million for 2027 and 17.3 million for 2028.',
+    },
+    points: [
+      { it: 'Secondo Adnkronos, un emendamento conferma a 5 milioni di euro l’importo massimo garantito dal Fondo di garanzia per le PMI, lo rende stabile dal 1° gennaio 2027 ed estende l’accesso agli enti del Terzo settore.', en: 'According to Adnkronos, one amendment confirms at 5 million euro the maximum amount guaranteed by the SME Guarantee Fund, makes it permanent from 1 January 2027 and extends access to third-sector bodies.' },
+      { it: 'Secondo ANSA, il sottosegretario all’Economia Federico Freni ha spiegato in commissione che un emendamento del governo ha copertura sul fondo per le proposte parlamentari, che «viene ricaricato dello stesso importo detratto da questo emendamento».', en: 'According to ANSA, Economy Undersecretary Federico Freni told the committee that one government amendment is funded from the fund for parliamentary proposals, which “is topped up by the same amount deducted by this amendment”.' },
+      { it: 'Secondo Adnkronos, Cecilia Guerra (PD) ha definito «un comportamento scorretto» la presentazione di testi del governo che riprendono emendamenti delle opposizioni invece di riformularli; Freni ha risposto: «Non c’è dolo», promettendo verifiche per la settimana successiva.', en: 'According to Adnkronos, Cecilia Guerra (PD) called it “improper conduct” for the government to table texts that duplicate opposition amendments instead of reformulating them; Freni replied: “There is no intent”, promising checks the following week.' },
+      { it: 'Secondo ANSA e AGI, il viceministro dell’Economia Maurizio Leo ha detto che sulla misura IRAP per le banche si potranno valutare «ritocchi» per venire incontro a richieste delle banche di minori dimensioni.', en: 'According to ANSA and AGI, Deputy Economy Minister Maurizio Leo said that “adjustments” to the IRAP measure for banks could be considered to meet requests from smaller banks.' },
+      { it: 'Secondo Adnkronos, nella prima giornata di voto sono stati respinti 26 emendamenti, tutti delle opposizioni, tra cui una proposta unitaria per un fondo da 4,5 miliardi per il 2027; secondo ANSA e Adnkronos, l’esame riprende mercoledì 9 dicembre e, secondo ANSA, l’obiettivo è portare la manovra in Aula il 18 dicembre.', en: 'According to Adnkronos, on the first day of voting 26 amendments were rejected, all from the opposition, including a joint proposal for a 4.5 billion euro fund for 2027; according to ANSA and Adnkronos, the examination resumes on Wednesday 9 December and, according to ANSA, the aim is to bring the budget to the Chamber floor on 18 December.' },
+    ],
+    question: {
+      it: 'Secondo te, quali priorità dovrebbe avere la legge di bilancio nelle modifiche discusse in Parlamento?',
+      en: 'In your view, what priorities should the budget law have in the changes being discussed in Parliament?',
+    },
+    links: [
+      { label: { it: 'ANSA: primo pacchetto di 20 emendamenti del governo; Leo sulle banche piccole (3/12)', en: 'ANSA: first package of 20 government amendments; Leo on smaller banks (3/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/politica/2026/12/03/primo-pacchetto-di-20-emendamenti-del-governo-da-scuola-a-minacce-ibride_ec5bda4c-3095-4037-8759-0096e597a1c0.html' },
+      { label: { it: 'ANSA: manovra, arrivano 20 emendamenti del governo (3/12)', en: 'ANSA: budget, 20 government amendments arrive (3/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/economia/2026/12/03/manovra-arrivano-20-emendamenti-del-governo-fondi-contro-minacce-ibride-e-cybersicurezza_3c4919e9-8b7e-4b1f-b101-72b32ca0312a.html' },
+      { label: { it: 'AGI: manovra, resiste il condono edilizio, verso ritocchi su banche (3/12)', en: 'AGI: budget, building-amnesty deal holds, towards adjustments for banks (3/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/economia/news/2026-12-03/manovra-condono-edilizio-banche-40291652/' },
+      { label: { it: 'Adnkronos: il governo deposita il primo pacchetto di 20 emendamenti (3/12)', en: 'Adnkronos: the government tables the first package of 20 amendments (3/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/economia/manovra-pacchetto-emendamenti_QhgFuXeCEZV2WyO3ZMn0N' },
+    ],
+    checked: '2026-12-04',
+  },
+  {
     id: '2026-12-03-decreto-ex-ilva',
     date: '2026-12-03',
     area: { it: 'Lavoro e industria', en: 'Work and industry' },
