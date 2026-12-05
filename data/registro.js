@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-05', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sull’accordo dei ministri dell’Interno Ue sulla riserva di solidarietà 2027 del Patto su migrazione e asilo (3 dicembre), dalle fonti ANSA del 3 dicembre, AGI e Adnkronos del 4 dicembre. Sondaggi invariati: nessuna Supermedia più recente di quella del 3 dicembre.',
+      en: 'New topic of the day on the EU interior ministers’ agreement on the 2027 solidarity pool under the Pact on Migration and Asylum (3 December), from ANSA reports of 3 December and AGI and Adnkronos of 4 December. Polls unchanged: no Supermedia newer than 3 December.',
+    },
+    link: `${REPORTS}2026-12-05.md`,
+  },
+  {
     date: '2026-12-04', kind: 'aggiornamento',
     text: {
       it: 'Sondaggi aggiornati alla Supermedia YouTrend/Agi del 3 dicembre (sondaggi dal 19 novembre al 2 dicembre), pubblicata da AGI il 3 dicembre: le variazioni sono rispetto alla Supermedia del 19 novembre già sul sito. Nuovo tema del giorno sul primo pacchetto di 20 emendamenti del governo alla legge di bilancio, dalle fonti ANSA, AGI e Adnkronos del 3 dicembre.',

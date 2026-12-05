@@ -9,6 +9,36 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-05-migranti-solidarieta-ue-2027',
+    date: '2026-12-05',
+    area: { it: 'Immigrazione', en: 'Immigration' },
+    title: {
+      it: 'Migranti, accordo dei ministri Ue sulla solidarietà 2027: riferimento a 30.000 ricollocamenti, Italia esentata dai contributi',
+      en: 'Migration: EU ministers agree on 2027 solidarity: a 30,000-relocation reference, Italy exempt from contributions',
+    },
+    summary: {
+      it: 'Il 3 dicembre i ministri dell’Interno dell’Unione europea hanno raggiunto un accordo politico sulla riserva di solidarietà per il 2027 prevista dal Patto Ue sulla migrazione e l’asilo, con un riferimento di 30.000 ricollocamenti di richiedenti asilo, pari a 600 milioni di euro (ANSA, AGI, Adnkronos). Italia, Spagna, Grecia e Cipro, considerati Stati sotto pressione migratoria, non sono obbligati ad attuare i contributi di solidarietà (ANSA, AGI, Adnkronos).',
+      en: 'On 3 December the European Union’s interior ministers reached a political agreement on the 2027 solidarity pool under the EU Pact on Migration and Asylum, with a reference of 30,000 relocations of asylum seekers, equal to 600 million euro (ANSA, AGI, Adnkronos). Italy, Spain, Greece and Cyprus, considered member states under migratory pressure, are not obliged to make solidarity contributions (ANSA, AGI, Adnkronos).',
+    },
+    points: [
+      { it: 'Secondo ANSA e AGI, senza l’esenzione la quota di riferimento dell’Italia sarebbe stata pari al 12,729% del totale; secondo ANSA, la quota è calcolata per metà sulla popolazione e per metà sul PIL.', en: 'According to ANSA and AGI, without the exemption Italy’s reference share would have been 12.729% of the total; according to ANSA, shares are calculated half on population and half on GDP.' },
+      { it: 'Secondo AGI e Adnkronos, i ricollocamenti promessi sono 5.000 dalla Germania, 4.753 dalla Francia, 949 dalla Romania, 20 da Malta e 10 dalla Bulgaria; secondo Adnkronos, in totale 10.732 persone.', en: 'According to AGI and Adnkronos, the pledged relocations are 5,000 from Germany, 4,753 from France, 949 from Romania, 20 from Malta and 10 from Bulgaria; according to Adnkronos, 10,732 people in total.' },
+      { it: 'Secondo AGI e Adnkronos, Austria, Croazia, Repubblica Ceca, Estonia e Polonia hanno ottenuto una deduzione totale dei contributi e la Bulgaria una deduzione parziale.', en: 'According to AGI and Adnkronos, Austria, Croatia, the Czech Republic, Estonia and Poland obtained a full deduction of their contributions and Bulgaria a partial one.' },
+      { it: 'Secondo Adnkronos, i contributi finanziari e materiali promessi arrivano a poco meno di 156,6 milioni di euro e il riferimento di 30.000 ricollocamenti o 600 milioni è una soglia teorica di calcolo.', en: 'According to Adnkronos, the pledged financial and material contributions come to just under 156.6 million euro, and the reference of 30,000 relocations or 600 million is a theoretical calculation threshold.' },
+      { it: 'Secondo ANSA e Adnkronos, l’attuazione partirà all’inizio del 2027 con il forum Ue sulla solidarietà presieduto dalla Commissione europea; secondo ANSA, il Consiglio adotterà formalmente le decisioni entro dicembre.', en: 'According to ANSA and Adnkronos, implementation will start at the beginning of 2027 through the EU solidarity forum chaired by the European Commission; according to ANSA, the Council will formally adopt the decisions by December.' },
+    ],
+    question: {
+      it: 'Secondo te, come dovrebbe essere condivisa tra gli Stati dell’Unione europea la responsabilità dell’accoglienza dei richiedenti asilo?',
+      en: 'In your view, how should responsibility for receiving asylum seekers be shared among European Union member states?',
+    },
+    links: [
+      { label: { it: 'ANSA: il Consiglio Ue fissa a 30mila la quota dei ricollocamenti per il 2027 (3/12)', en: 'ANSA: EU Council sets the 2027 relocation reference at 30,000 (3/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/mondo/europa/2026/12/03/il-consiglio-ue-fissa-a-30mila-la-quota-dei-ricollocamenti-per-il-2027_19674c92-31e7-4d88-b71b-69a4f20271e9.html' },
+      { label: { it: 'AGI: migranti, Italia esentata dal contributo Ue, 30mila da ricollocare (4/12)', en: 'AGI: migration, Italy exempt from EU contribution, 30,000 to relocate (4/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/estero/news/2026-12-04/migranti-ricollocamento-patto-ue-40295055/' },
+      { label: { it: 'Adnkronos Eurofocus: cosa prevede la nuova solidarietà europea sui migranti (4/12)', en: 'Adnkronos Eurofocus: what the new EU solidarity on migration provides (4/12, in Italian)' }, host: 'eurofocus.adnkronos.com', url: 'https://eurofocus.adnkronos.com/fatti/patto-migranti-ue-pool-solidarieta-2027/' },
+    ],
+    checked: '2026-12-05',
+  },
+  {
     id: '2026-12-04-manovra-emendamenti-governo',
     date: '2026-12-04',
     area: { it: 'Legge di bilancio', en: 'Budget law' },
