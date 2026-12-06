@@ -9,6 +9,37 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-06-sanita-pubblica-manovra',
+    date: '2026-12-06',
+    area: { it: 'Sanità', en: 'Healthcare' },
+    title: {
+      it: 'Sanità pubblica e manovra: corteo a Roma di medici, infermieri e associazioni, il governo lavora a più fondi',
+      en: 'Public healthcare and the budget: doctors, nurses and associations march in Rome, the government works on more funding',
+    },
+    summary: {
+      it: 'Il 5 dicembre a Roma si è svolta una manifestazione a difesa del Servizio sanitario nazionale promossa, secondo ANSA, da oltre 60 organizzazioni tra sindacati, federazioni professionali, associazioni di pazienti, studenti e terzo settore, con lo slogan «Difendiamo uniti la sanità pubblica»; secondo gli organizzatori, citati da ANSA, i partecipanti erano circa 15mila (ANSA, Adnkronos). Nel frattempo, secondo AGI, il governo lavora a modifiche alla legge di bilancio per aumentare il Fondo sanitario nazionale, oggi all’esame della commissione Bilancio della Camera.',
+      en: 'On 5 December a demonstration in defence of the National Health Service took place in Rome, organised, according to ANSA, by more than 60 organisations including trade unions, professional federations, patient associations, students and the third sector, under the slogan “Let us defend public healthcare together”; according to the organisers, quoted by ANSA, about 15,000 people took part (ANSA, Adnkronos). Meanwhile, according to AGI, the government is working on changes to the budget law, now before the Chamber of Deputies’ Budget Committee, to increase the National Health Fund.',
+    },
+    points: [
+      { it: 'Secondo ANSA, le organizzazioni chiedono nuove assunzioni, aumenti dei compensi e investimenti organizzativi per il Servizio sanitario nazionale e un finanziamento pluriennale stabile; secondo Adnkronos, il corteo è andato da piazza Vittorio ai Fori Imperiali.', en: 'According to ANSA, the organisations are calling for new hiring, higher pay and organisational investment for the National Health Service, and for stable multi-year funding; according to Adnkronos, the march went from Piazza Vittorio to the Fori Imperiali.' },
+      { it: 'Secondo AGI, il governo avrebbe reperito 500 milioni di euro per aumentare il Fondo sanitario nazionale, una cifra che le Regioni ritengono ancora insufficiente, e sarebbe in corso il tentativo di arrivare fino a un miliardo.', en: 'According to AGI, the government has reportedly found 500 million euro to increase the National Health Fund, an amount the Regions still consider insufficient, and an attempt to reach up to one billion is reportedly under way.' },
+      { it: 'Secondo ANSA, il ministro della Salute Orazio Schillaci ha detto: «stiamo lavorando per avere più fondi da destinare agli incrementi degli stipendi» del personale che lavora in esclusiva nel Servizio sanitario nazionale; secondo Adnkronos, la presidente del Consiglio Giorgia Meloni ha detto che «i medici meritano risposte quando scendono in piazza».', en: 'According to ANSA, Health Minister Orazio Schillaci said the government is “working to have more funds for salary increases” for staff working exclusively in the National Health Service; according to Adnkronos, Prime Minister Giorgia Meloni said that “doctors deserve answers when they take to the streets”.' },
+      { it: 'Secondo ANSA, il sottosegretario Marcello Gemmato sostiene che nel biennio 2025-2027 l’aumento del Fondo sanitario nazionale è più del doppio di quello del biennio 2020-2022, passando da 5,4 a 9,8 miliardi di euro, e che «chi parla di definanziamento evidentemente dice una bugia».', en: 'According to ANSA, Undersecretary Marcello Gemmato maintains that in 2025-2027 the increase in the National Health Fund is more than double that of 2020-2022, going from 5.4 to 9.8 billion euro, and that “whoever talks of defunding is clearly telling a lie”.' },
+      { it: 'Al corteo erano presenti, secondo ANSA, la segretaria del Pd Elly Schlein, il presidente del M5s Giuseppe Conte e il segretario della Cgil Maurizio Landini; secondo AGI, Schlein ha detto che «questa pessima manovra taglia sanità pubblica e pensioni»; secondo ANSA, Conte sostiene che il governo non riserva alla sanità l’attenzione dovuta e Landini che i 500 milioni in più «non servono a nulla».', en: 'According to ANSA, PD secretary Elly Schlein, M5S president Giuseppe Conte and CGIL secretary Maurizio Landini were at the march; according to AGI, Schlein said that “this terrible budget cuts public healthcare and pensions”; according to ANSA, Conte maintains that the government does not give healthcare the attention it deserves, and Landini that the extra 500 million “are of no use”.' },
+      { it: 'Secondo AGI e Adnkronos, il termine per gli emendamenti del governo e dei relatori alla legge di bilancio nella commissione Bilancio della Camera è fissato al 10 dicembre; secondo AGI, non sono esclusi slittamenti.', en: 'According to AGI and Adnkronos, the deadline for government and rapporteur amendments to the budget law in the Chamber’s Budget Committee is 10 December; according to AGI, delays cannot be ruled out.' },
+    ],
+    question: {
+      it: 'Secondo te, quali dovrebbero essere le priorità nel finanziamento del Servizio sanitario nazionale?',
+      en: 'In your view, what should the priorities be in funding the National Health Service?',
+    },
+    links: [
+      { label: { it: 'ANSA: il mondo della sanità in corteo, «salviamo quella pubblica» (5/12)', en: 'ANSA: the healthcare sector marches, “let us save public healthcare” (5/12, in Italian)' }, host: 'ansa.it', url: 'https://ansa.it/canale_saluteebenessere/notizie/sanita/2026/12/04/torna-in-piazza-il-mondo-della-sanita-chiediamo-piu-risorse_4926cff4-734a-4198-befc-c8a9cf557628.html' },
+      { label: { it: 'AGI: manovra, condono e sanità (5/12)', en: 'AGI: budget, building amnesty and healthcare (5/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/economia/news/2026-12-05/manovra-condono-sanita-40305399/' },
+      { label: { it: 'Adnkronos: medici e infermieri in piazza per la sanità pubblica (5/12)', en: 'Adnkronos: doctors and nurses march for public healthcare (5/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/economia/sanita-manovra-manifestazione-ssn_1EsoUtzsNemH9KxpAAjZlb' },
+    ],
+    checked: '2026-12-06',
+  },
+  {
     id: '2026-12-05-migranti-solidarieta-ue-2027',
     date: '2026-12-05',
     area: { it: 'Immigrazione', en: 'Immigration' },

@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-06', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sulla manifestazione a Roma per la sanità pubblica (5 dicembre) e sul lavoro del governo per aumentare il Fondo sanitario nazionale nella legge di bilancio, dalle fonti ANSA, AGI e Adnkronos del 5 dicembre. Sondaggi invariati: nessuna Supermedia più recente di quella del 3 dicembre.',
+      en: 'New topic of the day on the demonstration in Rome for public healthcare (5 December) and the government’s work to increase the National Health Fund in the budget law, from ANSA, AGI and Adnkronos reports of 5 December. Polls unchanged: no Supermedia newer than 3 December.',
+    },
+    link: `${REPORTS}2026-12-06.md`,
+  },
+  {
     date: '2026-12-05', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sull’accordo dei ministri dell’Interno Ue sulla riserva di solidarietà 2027 del Patto su migrazione e asilo (3 dicembre), dalle fonti ANSA del 3 dicembre, AGI e Adnkronos del 4 dicembre. Sondaggi invariati: nessuna Supermedia più recente di quella del 3 dicembre.',
