@@ -9,6 +9,37 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-07-condono-bozza-mit',
+    date: '2026-12-07',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Condono edilizio nella manovra: nuova bozza dei tecnici del Mit, la maggioranza cerca l’intesa e le opposizioni criticano',
+      en: 'Building amnesty in the budget: a new draft by Infrastructure Ministry experts, the majority seeks agreement and the opposition criticises',
+    },
+    summary: {
+      it: 'Secondo ANSA, il 6 dicembre è stata aggiornata la bozza dell’emendamento alla legge di bilancio sul condono edilizio, con le integrazioni dei tecnici del Ministero delle infrastrutture e dei trasporti (Mit), per chiudere le domande ancora pendenti dei tre condoni edilizi del passato. Secondo AGI, la maggioranza non ha ancora concordato una proposta unica e un nuovo testo del Mit è atteso dal 9 dicembre; secondo AGI e Adnkronos, il termine per gli emendamenti del governo e dei relatori in commissione Bilancio della Camera è il 10 dicembre.',
+      en: 'According to ANSA, on 6 December the draft amendment to the budget law on the building amnesty (condono edilizio) was updated with additions by experts of the Ministry of Infrastructure and Transport (MIT), to close the still-pending applications from the three past building amnesties. According to AGI, the majority has not yet agreed on a single proposal and a new MIT text is expected from 9 December; according to AGI and Adnkronos, the deadline for government and rapporteur amendments in the Chamber’s Budget Committee is 10 December.',
+    },
+    points: [
+      { it: 'Secondo ANSA, la nuova bozza prevede la sospensione delle demolizioni per gli immobili oggetto della procedura straordinaria, fino ai termini per la definizione delle pratiche.', en: 'According to ANSA, the new draft provides for suspending demolitions of buildings covered by the extraordinary procedure until the deadlines for settling the applications.' },
+      { it: 'Secondo AGI, l’ipotesi del Mit fissa la scadenza per definire le domande pendenti a ottobre 2027 per gli immobili senza vincoli e ad aprile 2028 per quelli vincolati, con il silenzio-assenso nei casi previsti; secondo ANSA, le soprintendenze avrebbero tempo fino al 31 ottobre 2027 per esprimersi, esclusi tra l’altro i vincoli di inedificabilità assoluta.', en: 'According to AGI, the MIT hypothesis sets the deadline for settling pending applications at October 2027 for unconstrained buildings and April 2028 for constrained ones, with tacit approval (silenzio-assenso) where provided; according to ANSA, heritage offices (soprintendenze) would have until 31 October 2027 to give their opinion, with exclusions including absolute no-build constraints.' },
+      { it: 'Secondo ANSA, la bozza modifica anche l’articolo 36-bis del Testo unico dell’edilizia, consentendo la sanatoria di difformità parziali e variazioni essenziali realizzate anche dopo la fine dei lavori autorizzati.', en: 'According to ANSA, the draft also amends article 36-bis of the Consolidated Building Act, allowing partial non-conformities and essential variations made even after the end of the authorised works to be regularised.' },
+      { it: 'Secondo AGI, la Lega vuole accelerare lo smaltimento di oltre 4 milioni di domande pendenti stimate, per circa due terzi risalenti al 1985, e Fratelli d’Italia vuole superare le piccole difformità che bloccano gli immobili; secondo Adnkronos, il vicepremier Matteo Salvini ha definito la misura «una risposta a più di 4 milioni di cittadini italiani».', en: 'According to AGI, the League wants to speed up the clearing of an estimated more than 4 million pending applications, about two thirds dating from 1985, and Brothers of Italy wants to resolve minor non-conformities that block properties; according to Adnkronos, Deputy Prime Minister Matteo Salvini called the measure “a response to more than 4 million Italian citizens”.' },
+      { it: 'Secondo ANSA, il co-portavoce di Avs Angelo Bonelli avverte del rischio di un «condono permanente» e il capogruppo del Pd al Senato Francesco Boccia parla di una «mostruosità pericolosa»; secondo AGI, le opposizioni insistono in particolare sul punto delle piccole difformità.', en: 'According to ANSA, AVS co-leader Angelo Bonelli warns of the risk of a “permanent amnesty” and PD Senate group leader Francesco Boccia speaks of a “dangerous monstrosity”; according to AGI, the opposition is pressing in particular on the minor non-conformities point.' },
+    ],
+    question: {
+      it: 'Secondo te, come dovrebbero essere gestite le domande di condono edilizio ancora in attesa di risposta?',
+      en: 'In your view, how should building-amnesty applications still awaiting an answer be handled?',
+    },
+    links: [
+      { label: { it: 'ANSA: vincoli paesaggistici e ruspe, il condono si allarga ancora (6/12)', en: 'ANSA: landscape constraints and demolitions, the amnesty widens again (6/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/politica/2026/12/06/bozza-condono-silenzio-assenso-anche-con-vincoli-paesaggistici_282e2161-5ae4-4273-ba35-b6e5e7660f19.html' },
+      { label: { it: 'ANSA: nuova bozza condono, stop alle demolizioni in attesa della sanatoria (6/12)', en: 'ANSA: new amnesty draft, demolitions halted pending regularisation (6/12, in Italian)' }, host: 'ansa.it', url: 'https://ansa.it/sito/notizie/economia/2026/12/06/nuova-bozza-condono-stop-alle-demolizioni-in-attesa-della-sanatoria_5d8a2dd3-3f72-4558-952b-82cfcaab66ba.html' },
+      { label: { it: 'AGI: sanità e condono, il governo lavora alle modifiche della manovra (6/12)', en: 'AGI: healthcare and amnesty, the government works on budget changes (6/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/economia/news/2026-12-06/sanita-condono-modifiche-manovra-40324764/' },
+      { label: { it: 'Adnkronos: condono, la maggioranza cerca la sintesi (3/12)', en: 'Adnkronos: amnesty, the majority seeks a compromise (3/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/economia/condono-governo-ipotesi-iter-tappe-silenzio-assenso_2Z3Qyw05jD3A7hdfTYEVSB' },
+    ],
+    checked: '2026-12-07',
+  },
+  {
     id: '2026-12-06-sanita-pubblica-manovra',
     date: '2026-12-06',
     area: { it: 'Sanità', en: 'Healthcare' },
