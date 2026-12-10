@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-10', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sulla riunione a Palazzo Chigi del 9 dicembre sull’emendamento alla legge di bilancio sul condono edilizio e sulle reazioni delle opposizioni, dalle fonti ANSA, AGI e Adnkronos del 9 dicembre. Sondaggi invariati: nessuna Supermedia più recente di quella del 3 dicembre.',
+      en: 'New topic of the day on the 9 December meeting at Palazzo Chigi on the budget-law amendment on the building amnesty and on the opposition’s reactions, from ANSA, AGI and Adnkronos reports of 9 December. Polls unchanged: no Supermedia newer than 3 December.',
+    },
+    link: `${REPORTS}2026-12-10.md`,
+  },
+  {
     date: '2026-12-07', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sulla bozza aggiornata dell’emendamento alla legge di bilancio sul condono edilizio, dalle fonti ANSA e AGI del 6 dicembre e Adnkronos del 3 dicembre. Sondaggi invariati: nessuna Supermedia più recente di quella del 3 dicembre.',

@@ -9,6 +9,37 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-10-condono-vertice-chigi',
+    date: '2026-12-10',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Condono nella manovra: riunione a Palazzo Chigi, il governo prende tempo e le opposizioni annunciano una mozione in Senato',
+      en: 'Building amnesty in the budget: meeting at Palazzo Chigi, the government takes more time and the opposition announces a Senate motion',
+    },
+    summary: {
+      it: 'Il 9 dicembre a Palazzo Chigi si è svolta una riunione sull’emendamento alla legge di bilancio che riguarda le domande ancora pendenti dei condoni edilizi del 1985, 1994 e 2003; secondo AGI è stata convocata dal ministro delle Infrastrutture Matteo Salvini, con diversi ministri e i relatori di maggioranza. Secondo ANSA, il testo definitivo sul condono potrebbe arrivare dopo il termine del 10 dicembre per gli emendamenti di governo e relatori in commissione Bilancio della Camera, forse fino al 15 dicembre.',
+      en: 'On 9 December a meeting was held at Palazzo Chigi on the budget-law amendment concerning still-pending applications from the 1985, 1994 and 2003 building amnesties; according to AGI it was convened by Infrastructure Minister Matteo Salvini, with several ministers and the majority rapporteurs. According to ANSA, the final text on the amnesty could arrive after the 10 December deadline for government and rapporteur amendments in the Chamber’s Budget Committee, possibly as late as 15 December.',
+    },
+    points: [
+      { it: 'Secondo ANSA, una nota dopo la riunione indica che i Comuni dovranno esprimersi in tempi stabiliti sulle domande dei cittadini e che, scaduti i termini, si perfezionerà il silenzio-assenso, ed è confermata l’esclusione totale dei casi di inedificabilità e delle aree a rischio idrogeologico.', en: 'According to ANSA, a note after the meeting states that municipalities will have to rule on citizens’ applications within set deadlines and that, once those expire, tacit approval (silenzio-assenso) will apply, and that the total exclusion of no-build cases and of areas at hydrogeological risk is confirmed.' },
+      { it: 'Secondo AGI, la bozza darebbe ai cittadini da sei mesi a un anno per presentare la domanda e ai Comuni fino a 18 mesi, «quindi entro metà del 2028», per concludere l’esame.', en: 'According to AGI, the draft would give citizens six months to a year to apply and municipalities up to 18 months, “so by mid-2028”, to complete their review.' },
+      { it: 'Secondo Adnkronos, Paolo Trancassini (FdI) ha risposto alle opposizioni che gli emendamenti sul condono sono «nel fascicolo» e che «spesso la normalità è la riformulazione».', en: 'According to Adnkronos, Paolo Trancassini (Brothers of Italy) replied to the opposition that the amnesty amendments are “in the file” and that “reformulation is often the norm”.' },
+      { it: 'Secondo AGI e Adnkronos, Raffaella Paita (Iv) ha annunciato una mozione unitaria delle opposizioni in Senato: «Faremo una mozione contro il condono, contro la vergogna che sta accadendo in questo Paese»; secondo ANSA, il capogruppo del Pd al Senato Francesco Boccia ha detto: «Faremo tutto l’ostruzionismo possibile».', en: 'According to AGI and Adnkronos, Raffaella Paita (Italia Viva) announced a joint opposition motion in the Senate: “We will table a motion against the amnesty, against the disgrace happening in this country”; according to ANSA, PD Senate group leader Francesco Boccia said: “We will do all the obstruction we can”.' },
+      { it: 'Secondo ANSA e Adnkronos, Daniela Torto (M5s) ha chiesto che il termine per gli emendamenti venga rispettato, altrimenti «il nostro atteggiamento cambierà».', en: 'According to ANSA and Adnkronos, Daniela Torto (Five Star Movement) asked that the amendment deadline be respected, otherwise “our attitude will change”.' },
+    ],
+    question: {
+      it: 'Secondo te, quali tempi e quali regole dovrebbero valere per chiudere le domande di condono ancora pendenti?',
+      en: 'In your view, what timelines and rules should apply to close the building-amnesty applications still pending?',
+    },
+    links: [
+      { label: { it: 'ANSA: trattativa a oltranza sul condono, il governo prende tempo (9/12)', en: 'ANSA: non-stop talks on the amnesty, the government takes more time (9/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/politica/2026/12/09/trattativa-a-oltranza-sul-condono-il-governo-prende-tempo-_ade02969-16f2-47c6-bce1-02b05c884626.html' },
+      { label: { it: 'AGI: manovra tra condoni edilizi e nuovi emendamenti del governo (9/12)', en: 'AGI: budget between building amnesties and new government amendments (9/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/economia/news/2026-12-09/manovra-condoni-tempi-emendamenti-governo-40365451/' },
+      { label: { it: 'Adnkronos: mozione unitaria delle opposizioni in Senato contro il condono (9/12)', en: 'Adnkronos: joint opposition motion in the Senate against the amnesty (9/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/politica/manovra-2027-condono-mozione-unitaria-opposizioni_4uj7C4ErLXvS1GrlPQ6HCQ' },
+      { label: { it: 'Camera dei deputati: dossier sulla legge di bilancio 2027 (documento ufficiale)', en: 'Chamber of Deputies: dossier on the 2027 budget law (official document)' }, host: 'temi.camera.it', url: 'https://temi.camera.it/leg19/dossier/OCD18-23875/legge-bilancio-2027-profili-finanziari-vol-1.html' },
+    ],
+    checked: '2026-12-10',
+  },
+  {
     id: '2026-12-07-condono-bozza-mit',
     date: '2026-12-07',
     area: { it: 'Legge di bilancio', en: 'Budget law' },
