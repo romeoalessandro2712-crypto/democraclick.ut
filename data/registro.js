@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-11', kind: 'aggiornamento',
+    text: {
+      it: 'Sondaggi aggiornati alla Supermedia YouTrend/Agi del 10 dicembre (sondaggi dal 26 novembre al 9 dicembre), come pubblicata da AGI. Nuovo tema del giorno sul secondo pacchetto di emendamenti del governo alla legge di bilancio e sullo stralcio della rateizzazione dei crediti Superbonus, dalle fonti ANSA del 10 dicembre e Adnkronos dell’11 dicembre.',
+      en: 'Polls updated to the YouTrend/Agi Supermedia of 10 December (polls from 26 November to 9 December), as published by AGI. New topic of the day on the government’s second package of budget-law amendments and the removal of the Superbonus credit-spreading rule, from ANSA (10 December) and Adnkronos (11 December) reports.',
+    },
+    link: `${REPORTS}2026-12-11.md`,
+  },
+  {
     date: '2026-12-10', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sulla riunione a Palazzo Chigi del 9 dicembre sull’emendamento alla legge di bilancio sul condono edilizio e sulle reazioni delle opposizioni, dalle fonti ANSA, AGI e Adnkronos del 9 dicembre. Sondaggi invariati: nessuna Supermedia più recente di quella del 3 dicembre.',

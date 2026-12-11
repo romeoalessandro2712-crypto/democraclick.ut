@@ -9,6 +9,36 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-11-manovra-emendamenti-superbonus',
+    date: '2026-12-11',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Manovra: il governo deposita cinque emendamenti, tra cui lo stralcio della rateizzazione dei crediti Superbonus; il condono resta in sospeso',
+      en: 'Budget: the government files five amendments, including dropping the spreading of Superbonus credits; the building amnesty is still pending',
+    },
+    summary: {
+      it: 'Secondo ANSA, il 10 dicembre il governo ha depositato in commissione Bilancio della Camera un secondo pacchetto di cinque emendamenti alla legge di bilancio, tra cui la soppressione dello «spalma crediti» del Superbonus. Secondo ANSA e Adnkronos restano ancora fuori le partite più rilevanti, tra cui pensioni, scuola, fondi aggiuntivi per la sanità e il condono edilizio; secondo Adnkronos l’esame in commissione riprende il 15 dicembre.',
+      en: 'According to ANSA, on 10 December the government filed with the Chamber’s Budget Committee a second package of five amendments to the budget law, including the removal of the Superbonus “credit-spreading” rule. According to ANSA and Adnkronos the biggest issues are still left out, including pensions, schools, extra health funding and the building amnesty; according to Adnkronos the committee’s examination resumes on 15 December.',
+    },
+    points: [
+      { it: 'Secondo ANSA, il pacchetto comprende anche il rifinanziamento del credito d’imposta per il design, risorse per l’intelligenza artificiale e la cybersicurezza nelle Pmi, contributi aggiuntivi per le tv locali e una modifica dell’assetto dell’Organismo di controllo sull’assistenza sanitaria.', en: 'According to ANSA, the package also includes refinancing the design tax credit, resources for artificial intelligence and cybersecurity in SMEs, extra contributions for local TV stations and a change to the set-up of the health-care oversight body.' },
+      { it: 'Secondo Adnkronos, lo stralcio riguarda la norma sulla rateizzazione in dieci anni dei crediti del bonus 110% ed è arrivato dopo l’annuncio del ministro dell’Economia Giancarlo Giorgetti ad Atreju.', en: 'According to Adnkronos, the removal concerns the rule spreading the 110% bonus credits over ten years and followed an announcement by Economy Minister Giancarlo Giorgetti at Atreju.' },
+      { it: 'Secondo Adnkronos, il sottosegretario al Mef Federico Freni ha detto che la norma «ha carattere soppressivo», con «un impatto gestibile» che «non inficia in nessun modo il raggiungimento degli obiettivi programmatici», e ha aggiunto: «Siamo tutti d’accordo, maggioranza e opposizione, sul contenuto dell’emendamento».', en: 'According to Adnkronos, Economy Ministry undersecretary Federico Freni said the rule “is a deletion”, with “a manageable impact” that “in no way affects reaching the programme targets”, and added: “We all agree, majority and opposition, on the content of the amendment”.' },
+      { it: 'Secondo Adnkronos, le opposizioni contestano il metodo: per Cecilia Guerra (Pd) «Il governo oggi può farlo, il Parlamento non poteva», ricordando che un emendamento identico del Pd era stato dichiarato inammissibile; Gianmauro Dell’Olio (M5s) parla di «totale violazione dell’articolo 81 della Costituzione»; Marco Grimaldi (Avs) chiede una tabella dei saldi, perché «il Parlamento deve poter vedere i numeri».', en: 'According to Adnkronos, the opposition objects to the method: for Cecilia Guerra (PD) “The government can do it today, Parliament could not”, recalling that an identical PD amendment had been declared inadmissible; Gianmauro Dell’Olio (Five Star Movement) speaks of a “total violation of Article 81 of the Constitution”; Marco Grimaldi (AVS) asks for a table of the balances, because “Parliament must be able to see the numbers”.' },
+      { it: 'Secondo Adnkronos, l’emendamento sul condono edilizio non era tra quelli depositati e il testo «cambia ancora»; la presidente del Consiglio Giorgia Meloni ha detto ai cronisti: «Ci stiamo ancora lavorando».', en: 'According to Adnkronos, the building-amnesty amendment was not among those filed and the text “is changing again”; Prime Minister Giorgia Meloni told reporters: “We are still working on it”.' },
+    ],
+    question: {
+      it: 'Secondo te, come dovrebbero essere presentate e discusse in Parlamento le modifiche del governo alla legge di bilancio?',
+      en: 'In your view, how should the government’s changes to the budget law be presented and debated in Parliament?',
+    },
+    links: [
+      { label: { it: 'ANSA: depositati 5 emendamenti del governo, dal Superbonus all’IA (10/12)', en: 'ANSA: government files 5 amendments, from the Superbonus to AI (10/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/topnews/2026/12/10/manovra-depositati-5-emendamenti-del-governo-dal-superbonus-allia_7c3ffa5e-88c9-4a66-9d10-4b25a2640b82.html' },
+      { label: { it: 'Adnkronos: cambia ancora il condono, salta lo spalmacrediti del Superbonus (11/12)', en: 'Adnkronos: the amnesty changes again, Superbonus credit-spreading dropped (11/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/economia/manovra-condono-spalmacrediti-superbonus_72QbfmF9G0xwaMcvlMxr3m' },
+      { label: { it: 'Camera dei deputati: dossier sulla legge di bilancio 2027 (documento ufficiale)', en: 'Chamber of Deputies: dossier on the 2027 budget law (official document)' }, host: 'temi.camera.it', url: 'https://temi.camera.it/leg19/dossier/OCD18-23875/legge-bilancio-2027-profili-finanziari-vol-1.html' },
+    ],
+    checked: '2026-12-11',
+  },
+  {
     id: '2026-12-10-condono-vertice-chigi',
     date: '2026-12-10',
     area: { it: 'Legge di bilancio', en: 'Budget law' },
