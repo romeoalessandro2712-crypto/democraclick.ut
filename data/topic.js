@@ -9,6 +9,36 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-12-manovra-superbollo-relatori',
+    date: '2026-12-12',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Manovra: negli emendamenti dei relatori lo stop sperimentale al superbollo per il 2027; vertice di maggioranza a Palazzo Chigi',
+      en: 'Budget: the rapporteurs’ amendments include an experimental superbollo cut for 2027; majority meeting at Palazzo Chigi',
+    },
+    summary: {
+      it: 'Secondo ANSA, un emendamento dei relatori alla legge di bilancio, depositato in commissione Bilancio della Camera, alza in via sperimentale e solo per il 2027 da 185 a 200 kW la soglia di potenza oltre la quale si paga il superbollo, con una copertura di 69,4 milioni in tre anni. Secondo Adnkronos, l’11 dicembre la presidente del Consiglio Giorgia Meloni ha riunito a Palazzo Chigi un vertice di maggioranza con i vicepremier Antonio Tajani e Matteo Salvini e Maurizio Lupi (Noi moderati) per sciogliere gli ultimi nodi della manovra, che deve essere approvata da entrambe le Camere entro il 31 dicembre.',
+      en: 'According to ANSA, a rapporteurs’ amendment to the budget law, filed with the Chamber’s Budget Committee, raises on an experimental basis and for 2027 only, from 185 to 200 kW, the power threshold above which the superbollo (the surcharge on the car tax) is due, at a cost of 69.4 million over three years. According to Adnkronos, on 11 December Prime Minister Giorgia Meloni held a majority meeting at Palazzo Chigi with deputy prime ministers Antonio Tajani and Matteo Salvini and Maurizio Lupi (Noi Moderati) to settle the last open issues of the budget, which must be approved by both Chambers by 31 December.',
+    },
+    points: [
+      { it: 'Secondo ANSA, con la soglia a 200 kW uscirebbero dal superbollo 81.623 veicoli tra 185 e 200 kW, mentre 303.398 continuerebbero a pagarlo su una base ridotta di 15 kW; secondo Adnkronos l’impatto è di 64,3 milioni nel 2027, 2,6 milioni nel 2028 e 2,5 milioni nel 2029.', en: 'According to ANSA, with the threshold at 200 kW, 81,623 vehicles between 185 and 200 kW would no longer pay the superbollo, while 303,398 would keep paying it on a base reduced by 15 kW; according to Adnkronos the cost is 64.3 million in 2027, 2.6 million in 2028 and 2.5 million in 2029.' },
+      { it: 'Secondo Adnkronos, Matteo Salvini (Lega) ha commentato sui social: «Bene così, grande soddisfazione per un importante passo avanti in una battaglia che portiamo avanti da anni».', en: 'According to Adnkronos, Matteo Salvini (League) commented on social media: “Good, great satisfaction for an important step forward in a battle we have been fighting for years”.' },
+      { it: 'Secondo Adnkronos, il 10 dicembre, quando la misura era ancora un’ipotesi, il presidente dei senatori del Pd Francesco Boccia ha parlato di uno «sconto a chi non ne ha bisogno», e i parlamentari M5s delle commissioni Trasporti hanno scritto in una nota che il trasporto pubblico locale resta, nella manovra, «senza un centesimo in più».', en: 'According to Adnkronos, on 10 December, when the measure was still a hypothesis, PD Senate group leader Francesco Boccia called it “a discount for those who don’t need it”, and Five Star Movement members of the Transport committees wrote in a note that local public transport is left, in the budget, “without a cent more”.' },
+      { it: 'Secondo Adnkronos, il pacchetto dei relatori conta 34 proposte, tra cui la proroga al 31 dicembre 2027 delle norme per il superamento del precariato nel Servizio sanitario nazionale; la commissione Bilancio della Camera riprende l’esame martedì 15 dicembre.', en: 'According to Adnkronos, the rapporteurs’ package contains 34 proposals, including extending to 31 December 2027 the rules for ending temporary employment in the National Health Service; the Chamber’s Budget Committee resumes its examination on Tuesday 15 December.' },
+    ],
+    question: {
+      it: 'Secondo te, quali criteri dovrebbero guidare le scelte sulle tasse legate all’auto nella legge di bilancio?',
+      en: 'In your view, what criteria should guide decisions on car-related taxes in the budget law?',
+    },
+    links: [
+      { label: { it: 'ANSA: solo nel 2027 superbollo su auto sopra 200 kW, copertura 69,4 milioni in 3 anni (11/12)', en: 'ANSA: in 2027 only, superbollo on cars above 200 kW, 69.4 million over 3 years (11/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/11/manovra-sbloccato-il-nodo-del-superbollo-la-soglia-passa-da-da-185-a-200-kw_cfbc4125-73cd-49f8-8205-865a65b4e3d2.html' },
+      { label: { it: 'Camera dei deputati: dossier sulla legge di bilancio 2027 (documento ufficiale)', en: 'Chamber of Deputies: dossier on the 2027 budget law (official document)' }, host: 'temi.camera.it', url: 'https://temi.camera.it/leg19/dossier/OCD18-23875/legge-bilancio-2027-profili-finanziari-vol-1.html' },
+      { label: { it: 'Adnkronos: ipotesi sconto sperimentale sul superbollo per il 2027, Meloni stringe i tempi (12/12)', en: 'Adnkronos: experimental superbollo discount for 2027, Meloni speeds things up (12/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/economia/manovra-ipotesi-sconto-superbollo-aggiornamento_43Iprsf2wbEFRrrZEaKCQQ' },
+      { label: { it: 'Adnkronos: ipotesi sconto superbollo per i Suv, opposizioni all’attacco (10/12)', en: 'Adnkronos: superbollo discount for SUVs, the opposition attacks (10/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/economia/manovra-ipotesi-sconto-superbollo-suv-attacco-opposizioni_CE3YNhhYOTtEV1oVkDACE' },
+    ],
+    checked: '2026-12-12',
+  },
+  {
     id: '2026-12-11-manovra-emendamenti-superbonus',
     date: '2026-12-11',
     area: { it: 'Legge di bilancio', en: 'Budget law' },

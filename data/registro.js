@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-12', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sull’emendamento dei relatori alla legge di bilancio che alza solo per il 2027 la soglia del superbollo da 185 a 200 kW e sul vertice di maggioranza a Palazzo Chigi, dalle fonti ANSA dell’11 dicembre e Adnkronos del 10 e 12 dicembre. Sondaggi invariati: nessuna Supermedia più recente di quella del 10 dicembre.',
+      en: 'New topic of the day on the rapporteurs’ budget-law amendment raising the superbollo threshold from 185 to 200 kW for 2027 only, and on the majority meeting at Palazzo Chigi, from ANSA (11 December) and Adnkronos (10 and 12 December) reports. Polls unchanged: no Supermedia newer than 10 December.',
+    },
+    link: `${REPORTS}2026-12-12.md`,
+  },
+  {
     date: '2026-12-11', kind: 'aggiornamento',
     text: {
       it: 'Sondaggi aggiornati alla Supermedia YouTrend/Agi del 10 dicembre (sondaggi dal 26 novembre al 9 dicembre), come pubblicata da AGI. Nuovo tema del giorno sul secondo pacchetto di emendamenti del governo alla legge di bilancio e sullo stralcio della rateizzazione dei crediti Superbonus, dalle fonti ANSA del 10 dicembre e Adnkronos dell’11 dicembre.',
