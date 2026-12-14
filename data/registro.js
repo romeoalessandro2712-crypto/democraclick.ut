@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-14', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sull’intesa nella maggioranza sul condono per le domande pendenti del 1985, 1994 e 2003 nella legge di bilancio, dalle fonti ANSA, AGI e Adnkronos del 13 dicembre. Sondaggi invariati: nessuna Supermedia più recente di quella del 10 dicembre.',
+      en: 'New topic of the day on the majority agreement on the building amnesty for pending 1985, 1994 and 2003 applications in the budget law, from ANSA, AGI and Adnkronos reports of 13 December. Polls unchanged: no Supermedia newer than 10 December.',
+    },
+    link: `${REPORTS}2026-12-14.md`,
+  },
+  {
     date: '2026-12-12', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sull’emendamento dei relatori alla legge di bilancio che alza solo per il 2027 la soglia del superbollo da 185 a 200 kW e sul vertice di maggioranza a Palazzo Chigi, dalle fonti ANSA dell’11 dicembre e Adnkronos del 10 e 12 dicembre. Sondaggi invariati: nessuna Supermedia più recente di quella del 10 dicembre.',

@@ -9,6 +9,37 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-14-manovra-condono-intesa',
+    date: '2026-12-14',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Manovra: intesa nella maggioranza sul condono per le domande pendenti del 1985, 1994 e 2003; il ministro Giuli dà parere favorevole',
+      en: 'Budget: majority agreement on the building amnesty for pending applications from 1985, 1994 and 2003; Minister Giuli gives the go-ahead',
+    },
+    summary: {
+      it: 'Secondo ANSA e AGI, il 13 dicembre la maggioranza ha raggiunto un’intesa sulla norma della legge di bilancio che riguarda le domande di condono edilizio ancora pendenti dei condoni del 1985, 1994 e 2003, dopo il parere favorevole del ministro della Cultura Alessandro Giuli. Secondo ANSA, la mediazione rende «effettivi» i 12 mesi previsti per i pareri delle soprintendenze, e l’intesa dovrà diventare un emendamento dei relatori. Secondo Adnkronos, Giuli ha detto: «Le trattative si sono concluse nel migliore dei modi. La situazione è risolta».',
+      en: 'According to ANSA and AGI, on 13 December the majority reached an agreement on the budget-law rule on building-amnesty applications still pending from the 1985, 1994 and 2003 amnesties, after Culture Minister Alessandro Giuli gave his approval. According to ANSA, the compromise makes “effective” the 12 months set for the heritage offices’ (soprintendenze) opinions, and the agreement is to become a rapporteurs’ amendment. According to Adnkronos, Giuli said: “The negotiations ended in the best possible way. The situation is resolved”.',
+    },
+    points: [
+      { it: 'Secondo AGI, le soprintendenze hanno dodici mesi per i pareri, ventiquattro se servono verifiche statiche o sismiche; quando occorre un parere il Comune deve richiederlo entro dieci mesi, dopodiché il silenzio vale come assenso; il silenzio-assenso è escluso, tra l’altro, per gli interventi in aree vincolate a tutela dal rischio idrogeologico, anche quando il vincolo è successivo all’opera.', en: 'According to AGI, the heritage offices have twelve months to give their opinion, twenty-four if structural or seismic checks are needed; when an opinion is required the municipality must request it within ten months, after which silence counts as consent; silent consent is excluded, among other cases, for works in areas protected against hydrogeological risk, even when the protection came after the works.' },
+      { it: 'Secondo AGI, per aderire c’è tempo fino al 31 dicembre 2027, anche per gli eredi; nelle zone sismiche 1 e 2 è obbligatoria una polizza di almeno un anno contro i danni da terremoto; il Comune che non rispetta i termini deve restituire il contributo straordinario con gli interessi.', en: 'According to AGI, applicants have until 31 December 2027 to join, heirs included; in seismic zones 1 and 2 an insurance policy of at least one year against earthquake damage is mandatory; a municipality that misses the deadlines must refund the extraordinary contribution with interest.' },
+      { it: 'Secondo AGI, la relazione stima un contributo medio di 2.023 euro per pratica e, se aderissero tutte le 4,26 milioni di domande pendenti, un gettito di 8,63 miliardi, diviso tra Stato e Comuni.', en: 'According to AGI, the technical report estimates an average contribution of 2,023 euros per application and, if all 4.26 million pending applications joined, revenue of 8.63 billion, split between the State and municipalities.' },
+      { it: 'Secondo AGI, per il relatore Alberto Gusmeroli (Lega) il testo prevede che «Comuni e Soprintendenze siano tenuti a pronunciarsi entro termini definiti»; per Angelo Bonelli (Avs) «dodici mesi invece di sei non cambiano la sostanza», e Chiara Appendino (M5s) sostiene che «Regalano una sanatoria d’oro a chi ha costruito abusivamente, solo perché nessuno ha fatto in tempo a dire ‘no’».', en: 'According to AGI, for rapporteur Alberto Gusmeroli (League) the text requires that “municipalities and heritage offices rule within set deadlines”; for Angelo Bonelli (AVS) “twelve months instead of six do not change the substance”, and Chiara Appendino (Five Star Movement) argues that “They are handing a golden amnesty to those who built illegally, only because nobody managed to say ‘no’ in time”.' },
+      { it: 'Secondo ANSA, la commissione Bilancio della Camera riprenderà i lavori martedì 15 dicembre e appare, al momento, difficile l’approdo della manovra in Aula per venerdì 18 dicembre.', en: 'According to ANSA, the Chamber’s Budget Committee resumes work on Tuesday 15 December, and for now it looks difficult for the budget to reach the floor by Friday 18 December.' },
+    ],
+    question: {
+      it: 'Secondo te, come andrebbero bilanciati i tempi delle risposte ai cittadini e la tutela del territorio nelle pratiche di condono ancora aperte?',
+      en: 'In your view, how should timely answers to citizens be balanced against protecting the land in building-amnesty cases that are still open?',
+    },
+    links: [
+      { label: { it: 'ANSA: si sblocca l’accordo sul condono, 12 mesi per le soprintendenze (13/12)', en: 'ANSA: agreement on the building amnesty unblocked, 12 months for the heritage offices (13/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/economia/aziende/2026/12/13/accordo-raggiunto-sul-condono-ce-il-parere-favorevole-di-giuli-_417e2905-5d89-4693-9050-dfbe55cd88be.html' },
+      { label: { it: 'AGI: cosa prevede l’accordo sul condono e cos’è il silenzio-assenso (13/12)', en: 'AGI: what the building-amnesty agreement provides and what silent consent is (13/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/politica/news/2026-12-13/manovra-condono-40411340/' },
+      { label: { it: 'Adnkronos: Giuli, «trattative sul condono concluse, situazione risolta» (13/12)', en: 'Adnkronos: Giuli, “amnesty talks concluded, situation resolved” (13/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/politica/manovra-condono-giuli-oggi_4Kxz5IN9h63fFxugV0QgbG' },
+      { label: { it: 'Camera dei deputati: dossier sulla legge di bilancio 2027 (documento ufficiale)', en: 'Chamber of Deputies: dossier on the 2027 budget law (official document)' }, host: 'temi.camera.it', url: 'https://temi.camera.it/leg19/dossier/OCD18-23875/legge-bilancio-2027-profili-finanziari-vol-1.html' },
+    ],
+    checked: '2026-12-14',
+  },
+  {
     id: '2026-12-12-manovra-superbollo-relatori',
     date: '2026-12-12',
     area: { it: 'Legge di bilancio', en: 'Budget law' },
