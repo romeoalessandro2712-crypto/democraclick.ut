@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-16', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sul pacchetto di sette emendamenti del governo alla legge di bilancio (banche, pensioni, sanità, scuola, Tfr), dalle fonti ANSA e AGI del 15 dicembre e Adnkronos del 16 dicembre. Sondaggi invariati: nessuna Supermedia più recente di quella del 10 dicembre.',
+      en: 'New topic of the day on the government’s package of seven budget-law amendments (banks, pensions, health, schools, severance pay), from ANSA and AGI reports of 15 December and Adnkronos of 16 December. Polls unchanged: no Supermedia newer than 10 December.',
+    },
+    link: `${REPORTS}2026-12-16.md`,
+  },
+  {
     date: '2026-12-14', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sull’intesa nella maggioranza sul condono per le domande pendenti del 1985, 1994 e 2003 nella legge di bilancio, dalle fonti ANSA, AGI e Adnkronos del 13 dicembre. Sondaggi invariati: nessuna Supermedia più recente di quella del 10 dicembre.',

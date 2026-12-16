@@ -9,6 +9,37 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-16-manovra-sette-emendamenti-governo',
+    date: '2026-12-16',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Manovra: il governo presenta sette emendamenti in commissione Bilancio, da banche e pensioni al Tfr',
+      en: 'Budget: the government tables seven amendments in the Budget Committee, from banks and pensions to severance pay (TFR)',
+    },
+    summary: {
+      it: 'Secondo ANSA (15 dicembre) e Adnkronos (16 dicembre), il governo ha depositato nella commissione Bilancio della Camera un pacchetto di sette emendamenti alla legge di bilancio. Secondo entrambe, il pacchetto cancella l’aumento di 3 punti dell’Ires per il settore finanziario e lo sostituisce con una deducibilità parziale dei costi: una quota indeducibile del 23% per la parte che supera 730.000 euro, deducibile poi in sette quote costanti. Secondo AGI, la maggioranza punta ad approvare i primi emendamenti e a dare il mandato al relatore entro venerdì o sabato.',
+      en: 'According to ANSA (15 December) and Adnkronos (16 December), the government has tabled a package of seven amendments to the budget law in the Chamber’s Budget Committee. According to both, the package cancels the 3-point increase in IRES corporate tax for the financial sector and replaces it with partial deductibility of costs: a 23% non-deductible share for the part above 730,000 euros, which can then be deducted in seven equal instalments. According to AGI, the majority aims to approve the first amendments and give the rapporteur the mandate by Friday or Saturday.',
+    },
+    points: [
+      { it: 'Secondo ANSA, la rivalutazione delle pensioni sale al 90% (dall’85%) per gli assegni tra 4 e 5 volte il minimo e al 60% (dal 53%) per quelli tra 5 e 6 volte il minimo.', en: 'According to ANSA, pension indexation rises to 90% (from 85%) for pensions between 4 and 5 times the minimum and to 60% (from 53%) for those between 5 and 6 times the minimum.' },
+      { it: 'Secondo ANSA, il fondo sanitario cresce di 510 milioni di euro in ciascuno degli anni 2027 e 2028 e di 260 milioni l’anno dal 2029; tra le coperture, l’imposta di bollo sui conti correnti dei soggetti diversi dalle persone fisiche passa da 118 a 250 euro.', en: 'According to ANSA, the health fund grows by 510 million euros in each of 2027 and 2028 and by 260 million a year from 2029; among the funding measures, stamp duty on bank accounts held by entities other than individuals rises from 118 to 250 euros.' },
+      { it: 'Secondo ANSA e AGI, viene eliminato il taglio degli organici di docenti e personale Ata; AGI parla di un taglio di 7mila posti.', en: 'According to ANSA and AGI, the planned cut in teaching and ATA (administrative and support) staff is removed; AGI puts the cut at 7,000 posts.' },
+      { it: 'Secondo Adnkronos, l’obbligo di versare il Tfr al fondo di Tesoreria Inps viene anticipato dal 2032 al 2029 per le imprese con almeno 40 dipendenti, e dal 2032 si estende a quelle con almeno 30.', en: 'According to Adnkronos, the obligation to pay severance pay (TFR) into the INPS Treasury fund is brought forward from 2032 to 2029 for firms with at least 40 employees, and from 2032 it extends to firms with at least 30.' },
+      { it: 'Secondo Adnkronos, il pacchetto prevede in via sperimentale «Quota 64»: uscita per chi entro il 31 dicembre 2026 ha 64 anni e 39 anni di contributi (uomini) o 38 (donne), con calcolo interamente contributivo; la platea stimata è di circa 40.000 persone.', en: 'According to Adnkronos, the package introduces an experimental “Quota 64”: retirement for those who by 31 December 2026 are 64 and have 39 years of contributions (men) or 38 (women), with the pension calculated entirely on contributions; the estimated number of people eligible is about 40,000.' },
+    ],
+    question: {
+      it: 'Secondo te, quali priorità dovrebbero guidare le modifiche alla legge di bilancio durante l’esame in Parlamento, e come andrebbero finanziate?',
+      en: 'In your view, what priorities should guide changes to the budget law while Parliament examines it, and how should they be funded?',
+    },
+    links: [
+      { label: { it: 'ANSA: pacchetto di 7 emendamenti del governo, dalle banche al Tfr (15/12)', en: 'ANSA: government package of 7 amendments, from banks to severance pay (15/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/politica/2026/12/15/manovra-pacchetto-di-7-emendamenti-del-governo-da-norme-sulle-banche-al-tfr_080a3cc2-3e13-4e87-807b-033aac532b16.html' },
+      { label: { it: 'Adnkronos: dal governo 7 emendamenti, pensioni, banche, Tfr e assunzioni (16/12)', en: 'Adnkronos: 7 government amendments on pensions, banks, severance pay and hiring (16/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/economia/manovra-emendamenti-governo-pensioni-banche-tfr_3kFJB0R4pupvetMxp9A3H1' },
+      { label: { it: 'AGI: condono edilizio, sanità e scuola, oggi gli emendamenti alla manovra (15/12)', en: 'AGI: building amnesty, health and schools, budget amendments due today (15/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/economia/news/2026-12-15/manovra-oggi-emendamenti-governo-condono-sanita-40423934/' },
+      { label: { it: 'Camera dei deputati: dossier sulla legge di bilancio 2027 (documento ufficiale)', en: 'Chamber of Deputies: dossier on the 2027 budget law (official document)' }, host: 'temi.camera.it', url: 'https://temi.camera.it/leg19/dossier/OCD18-23875/legge-bilancio-2027-profili-finanziari-vol-1.html' },
+    ],
+    checked: '2026-12-16',
+  },
+  {
     id: '2026-12-14-manovra-condono-intesa',
     date: '2026-12-14',
     area: { it: 'Legge di bilancio', en: 'Budget law' },
