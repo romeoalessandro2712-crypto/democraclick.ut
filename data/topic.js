@@ -9,6 +9,36 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-18-manovra-idroelettrico-strade-sicure',
+    date: '2026-12-18',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Manovra: depositata la riformulazione sulle concessioni idroelettriche; più militari per Strade Sicure e nuovo fondo per le pensioni di militari, polizia e vigili del fuoco',
+      en: 'Budget: revised rule on hydroelectric concessions tabled; more troops for “Strade Sicure” and a new pension fund for the military, police and firefighters',
+    },
+    summary: {
+      it: 'Secondo ANSA (17 dicembre) e Adnkronos (18 dicembre), i relatori hanno depositato in commissione Bilancio della Camera la riformulazione della norma della legge di bilancio sulle concessioni idroelettriche: per le concessioni in corso la quota di energia da contrattualizzare con il GSE scende dal 50-80% al 15-25%, con contratti di durata non superiore a sette anni. Secondo ANSA e AGI, la durata era inizialmente di 20 anni; secondo ANSA restano gli 800 milioni nel triennio 2028-2030 per gli impianti, e parte delle risorse va a Regioni e Province autonome. Secondo AGI, la maggioranza punta a chiudere in commissione entro sabato per portare il testo nell’Aula di Montecitorio domenica pomeriggio; secondo Adnkronos, con l’obiettivo di approvarlo martedì.',
+      en: 'According to ANSA (17 December) and Adnkronos (18 December), the rapporteurs have tabled in the Chamber’s Budget Committee a revised version of the budget-law rule on hydroelectric concessions: for existing concessions, the share of energy to be contracted with the GSE (the state energy services company) falls from 50-80% to 15-25%, with contracts lasting no more than seven years. According to ANSA and AGI, the term was originally 20 years; according to ANSA, the 800 million for the plants over 2028-2030 remains, and part of the resources goes to the Regions and Autonomous Provinces. According to AGI, the majority aims to finish in committee by Saturday so that the text reaches the Montecitorio floor on Sunday afternoon; according to Adnkronos, with the aim of approving it on Tuesday.',
+    },
+    points: [
+      { it: 'Secondo AGI e Adnkronos, il contingente dell’operazione Strade Sicure aumenta di 2.700 unità e arriva a 10.000; secondo AGI, l’aumento è finanziato togliendo 152 milioni dai fondi per le missioni internazionali.', en: 'According to AGI and Adnkronos, the “Strade Sicure” (Safe Streets) military contingent grows by 2,700 and reaches 10,000; according to AGI, the increase is funded by taking 152 million from the funds for international missions.' },
+      { it: 'Secondo AGI, nasce un fondo per le pensioni di Forze armate, forze di polizia e vigili del fuoco, con una dotazione di 18,43 miliardi distribuita su 34 annualità a partire dal 2030.', en: 'According to AGI, a fund is created for the pensions of the Armed Forces, police forces and firefighters, with 18.43 billion spread over 34 years starting in 2030.' },
+      { it: 'Secondo AGI, la soglia dell’exit tax sale da 800mila euro a 2 milioni e la norma riguarda il trasferimento in Paesi fuori dallo Spazio economico europeo inclusi nella black list del 1999, per chi ha almeno 8 anni di residenza negli ultimi 10.', en: 'According to AGI, the exit-tax threshold rises from 800,000 euros to 2 million, and the rule covers moves to countries outside the European Economic Area that are on the 1999 blacklist, for people with at least 8 years of residence in the last 10.' },
+      { it: 'Secondo AGI, la Lega esprime «grande soddisfazione per il maxi-emendamento del governo che recepisce la nostra proposta» sui militari a presidio di strade e stazioni; per Cecilia Guerra (Pd) «la maggioranza continua a comprimere il tempo a disposizione del Parlamento per esaminare la manovra», che a suo dire è «profondamente modificata rispetto alla versione uscita dal Consiglio dei ministri».', en: 'According to AGI, the League expresses “great satisfaction with the government’s maxi-amendment, which takes up our proposal” on troops guarding streets and stations; for Cecilia Guerra (PD) “the majority keeps squeezing the time Parliament has to examine the budget”, which in her view is “profoundly changed from the version that left the Council of Ministers”.' },
+    ],
+    question: {
+      it: 'Secondo te, come andrebbero bilanciati il tempo per l’esame parlamentare della legge di bilancio e la necessità di approvarla entro fine anno?',
+      en: 'In your view, how should the time Parliament needs to examine the budget law be balanced against the need to pass it by the end of the year?',
+    },
+    links: [
+      { label: { it: 'ANSA: depositato l’emendamento idroelettrico, contratti più brevi e più fondi alle Regioni (17/12)', en: 'ANSA: hydroelectric amendment tabled, shorter contracts and more funds for the Regions (17/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-ancora-nessun-voto-oggi-in-commissione-nuovo-rinvio-della-seduta_60733e51-f020-4442-b130-5d490c5e70e4.html' },
+      { label: { it: 'AGI: difesa, exit tax e le altre misure, la manovra prende forma (17/12)', en: 'AGI: defence, exit tax and other measures as the budget takes shape (17/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/estero/news/2026-12-17/manovra-2027-pensioni-detassazioni-novita-40484747/' },
+      { label: { it: 'Adnkronos: dalla Difesa all’idroelettrico, la manovra all’ultimo miglio (18/12)', en: 'Adnkronos: from defence to hydroelectric power, the budget on the last mile (18/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/economia/manovra-ddl-novita-modifiche_4SEDXIntCq4Etp5S3A0PKT' },
+      { label: { it: 'Camera dei deputati: dossier sulla legge di bilancio 2027 (documento ufficiale)', en: 'Chamber of Deputies: dossier on the 2027 budget law (official document)' }, host: 'temi.camera.it', url: 'https://temi.camera.it/leg19/dossier/OCD18-23875/legge-bilancio-2027-profili-finanziari-vol-1.html' },
+    ],
+    checked: '2026-12-18',
+  },
+  {
     id: '2026-12-16-manovra-sette-emendamenti-governo',
     date: '2026-12-16',
     area: { it: 'Legge di bilancio', en: 'Budget law' },

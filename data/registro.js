@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-18', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sulla riformulazione della norma sulle concessioni idroelettriche e sulle altre modifiche alla legge di bilancio (Strade Sicure, fondo pensioni per militari, polizia e vigili del fuoco, exit tax), dalle fonti ANSA e AGI del 17 dicembre e Adnkronos del 18 dicembre. Sondaggi invariati: la Supermedia del 17 dicembre non è stata letta per intero, quindi resta quella del 10 dicembre.',
+      en: 'New topic of the day on the revised rule on hydroelectric concessions and other budget-law changes (Strade Sicure, pension fund for the military, police and firefighters, exit tax), from ANSA and AGI reports of 17 December and Adnkronos of 18 December. Polls unchanged: the 17 December Supermedia could not be read in full, so the 10 December one stays.',
+    },
+    link: `${REPORTS}2026-12-18.md`,
+  },
+  {
     date: '2026-12-16', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sul pacchetto di sette emendamenti del governo alla legge di bilancio (banche, pensioni, sanità, scuola, Tfr), dalle fonti ANSA e AGI del 15 dicembre e Adnkronos del 16 dicembre. Sondaggi invariati: nessuna Supermedia più recente di quella del 10 dicembre.',
