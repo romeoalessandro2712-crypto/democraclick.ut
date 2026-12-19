@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-19', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sull’approvazione in commissione Bilancio della Camera del condono con silenzio-assenso per le domande pendenti del 1985, 1994 e 2003 e della nuova norma sull’idroelettrico, dalle fonti ANSA e Adnkronos del 18 dicembre. Sondaggi invariati: la Supermedia del 17 dicembre non è stata ancora letta per intero, quindi resta quella del 10 dicembre.',
+      en: 'New topic of the day on the Chamber Budget Committee’s approval of the building amnesty with tacit consent for pending 1985, 1994 and 2003 applications and of the new hydroelectric rule, from ANSA and Adnkronos reports of 18 December. Polls unchanged: the 17 December Supermedia still could not be read in full, so the 10 December one stays.',
+    },
+    link: `${REPORTS}2026-12-19.md`,
+  },
+  {
     date: '2026-12-18', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sulla riformulazione della norma sulle concessioni idroelettriche e sulle altre modifiche alla legge di bilancio (Strade Sicure, fondo pensioni per militari, polizia e vigili del fuoco, exit tax), dalle fonti ANSA e AGI del 17 dicembre e Adnkronos del 18 dicembre. Sondaggi invariati: la Supermedia del 17 dicembre non è stata letta per intero, quindi resta quella del 10 dicembre.',

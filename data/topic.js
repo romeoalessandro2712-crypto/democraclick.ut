@@ -9,6 +9,35 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-19-manovra-condono-silenzio-assenso',
+    date: '2026-12-19',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Manovra: la commissione Bilancio approva il condono con silenzio-assenso per le domande pendenti del 1985, 1994 e 2003 e la nuova norma sull’idroelettrico',
+      en: 'Budget: the Budget Committee approves the building amnesty with tacit consent for pending 1985, 1994 and 2003 applications, and the new hydroelectric rule',
+    },
+    summary: {
+      it: 'Secondo ANSA e Adnkronos, il 18 dicembre la commissione Bilancio della Camera ha approvato l’emendamento dei relatori alla legge di bilancio sulle domande di condono edilizio ancora pendenti del 1985, 1994 e 2003, con il meccanismo del silenzio-assenso. Secondo Adnkronos, si tratta di una procedura straordinaria e facoltativa: le dichiarazioni di «perdurante interesse» si possono presentare fino al 31 dicembre 2027 e il Comune risponde entro 12 mesi, o entro 24 mesi nei casi più complessi. Secondo entrambe le agenzie, è stato invece ritirato l’emendamento di Fratelli d’Italia (prima firmataria Imma Vietri) che avrebbe riaperto il condono del 2003. La commissione ha approvato anche la riscrittura della norma sulle concessioni idroelettriche. Secondo ANSA, il testo arriva nell’Aula della Camera domenica, con la fiducia lunedì.',
+      en: 'According to ANSA and Adnkronos, on 18 December the Chamber’s Budget Committee approved the rapporteurs’ budget-law amendment on still-pending building-amnesty (“condono”) applications from 1985, 1994 and 2003, using a tacit-consent (“silenzio-assenso”) mechanism. According to Adnkronos, it is an extraordinary and optional procedure: statements of “continuing interest” can be filed until 31 December 2027, and the municipality replies within 12 months, or within 24 months in more complex cases. According to both agencies, the Fratelli d’Italia amendment (first signatory Imma Vietri) that would have reopened the 2003 amnesty was instead withdrawn. The committee also approved the rewritten rule on hydroelectric concessions. According to ANSA, the text reaches the Chamber floor on Sunday, with a confidence vote on Monday.',
+    },
+    points: [
+      { it: 'Secondo Adnkronos, se l’ente non risponde vale il silenzio-assenso, tranne nei casi di vincoli di inedificabilità assoluta (comprese le aree a rischio idrogeologico) o di condanna definitiva per associazione mafiosa.', en: 'According to Adnkronos, if the authority does not reply, tacit consent applies, except where there are absolute building bans (including hydrogeological-risk areas) or a final conviction for mafia association.' },
+      { it: 'Secondo Adnkronos, nelle zone sismiche sono previsti controlli rafforzati, con un attestato di conformità statica e sismica o un progetto di messa in sicurezza firmato da un tecnico, e l’assicurazione obbligatoria contro le catastrofi per gli edifici nelle zone 1 e 2.', en: 'According to Adnkronos, stricter checks apply in seismic zones, with a certificate of structural and seismic compliance or a safety project signed by a technician, and compulsory catastrophe insurance for buildings in zones 1 and 2.' },
+      { it: 'Secondo Adnkronos, per le concessioni idroelettriche in corso la quota di energia da contrattualizzare scende al 15-25% per non più di sette anni, mentre resta al 50-80% per quelle scadute fino alla riassegnazione; i fondi sono 200 milioni per il 2028 e 300 milioni per ciascuno degli anni 2029 e 2030 (ANSA indica 800 milioni nel triennio 2028-2030).', en: 'According to Adnkronos, for existing hydroelectric concessions the share of energy to be contracted falls to 15-25% for no more than seven years, while it stays at 50-80% for expired ones until they are reassigned; funding is 200 million for 2028 and 300 million for each of 2029 and 2030 (ANSA gives 800 million over 2028-2030).' },
+      { it: 'Secondo ANSA, il Pd e il M5S hanno contestato in commissione la proposta di riaprire il condono del 2003, e il M5S ha minacciato l’ostruzionismo; secondo Adnkronos, il ritiro dell’emendamento è stato deciso dalla maggioranza, come riferito da fonti parlamentari.', en: 'According to ANSA, the PD and the Five Star Movement objected in committee to the proposal to reopen the 2003 amnesty, and the Five Star Movement threatened obstruction; according to Adnkronos, the withdrawal of the amendment was decided by the majority, as reported by parliamentary sources.' },
+    ],
+    question: {
+      it: 'Secondo te, come andrebbero trattate le domande di condono edilizio presentate anni fa e ancora senza risposta?',
+      en: 'In your view, how should building-amnesty applications filed years ago and still unanswered be handled?',
+    },
+    links: [
+      { label: { it: 'ANSA: via libera al silenzio-assenso, ma fallisce l’ultimo blitz sul condono (18-19/12)', en: 'ANSA: tacit consent approved, but last-minute push on the amnesty fails (18-19/12, in Italian)' }, host: 'ansa.it', url: 'https://ansa.it/sito/notizie/politica/2026/12/18/manovra-ok-della-commissione-allemendamento-sul-condono-ce-il-silenzio-assenso_0dd98c5d-e9e9-4b8c-ba69-a8831ec6bb98.html' },
+      { label: { it: 'Adnkronos: via libera al condono con il silenzio assenso, ok all’emendamento sull’idroelettrico (18/12)', en: 'Adnkronos: amnesty with tacit consent approved, hydroelectric amendment passed (18/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/economia/manovra-condono-ultime-notizie_61YdCksI9moK9gBG7HpzRa' },
+      { label: { it: 'Camera dei deputati: dossier sulla legge di bilancio 2027 (documento ufficiale)', en: 'Chamber of Deputies: dossier on the 2027 budget law (official document)' }, host: 'temi.camera.it', url: 'https://temi.camera.it/leg19/dossier/OCD18-23875/legge-bilancio-2027-profili-finanziari-vol-1.html' },
+    ],
+    checked: '2026-12-19',
+  },
+  {
     id: '2026-12-18-manovra-idroelettrico-strade-sicure',
     date: '2026-12-18',
     area: { it: 'Legge di bilancio', en: 'Budget law' },
