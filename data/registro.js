@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-20', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sull’arrivo della legge di bilancio nell’Aula della Camera dopo il via libera della commissione Bilancio, con Quota 64 e il voto finale atteso martedì 22 dicembre, dalle fonti ANSA, Adnkronos e AGI del 19 dicembre. Sondaggi invariati: la Supermedia del 17 dicembre non è stata ancora letta per intero, quindi resta quella del 10 dicembre.',
+      en: 'New topic of the day on the budget law reaching the Chamber floor after the Budget Committee’s approval, with Quota 64 and the final vote expected on Tuesday 22 December, from ANSA, Adnkronos and AGI reports of 19 December. Polls unchanged: the 17 December Supermedia still could not be read in full, so the 10 December one stays.',
+    },
+    link: `${REPORTS}2026-12-20.md`,
+  },
+  {
     date: '2026-12-19', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sull’approvazione in commissione Bilancio della Camera del condono con silenzio-assenso per le domande pendenti del 1985, 1994 e 2003 e della nuova norma sull’idroelettrico, dalle fonti ANSA e Adnkronos del 18 dicembre. Sondaggi invariati: la Supermedia del 17 dicembre non è stata ancora letta per intero, quindi resta quella del 10 dicembre.',

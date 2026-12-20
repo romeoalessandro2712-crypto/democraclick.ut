@@ -9,6 +9,36 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-20-manovra-aula-quota-64',
+    date: '2026-12-20',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Manovra: dopo il via libera della commissione Bilancio il testo arriva nell’Aula della Camera, con Quota 64 e il voto finale atteso martedì',
+      en: 'Budget: after the Budget Committee’s approval the text reaches the Chamber floor, with “Quota 64” and the final vote expected on Tuesday',
+    },
+    summary: {
+      it: 'Secondo ANSA e Adnkronos, il 19 dicembre, dopo una seduta notturna di votazioni (circa 17 ore secondo Adnkronos), la commissione Bilancio della Camera ha dato il mandato ai relatori Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D’Attis (FI) e Francesco Saverio Romano (Nm) a riferire in Aula sulla legge di bilancio. Secondo ANSA, il testo approda nell’Aula della Camera domenica 20 dicembre alle 16; secondo Adnkronos, la conclusione del voto è prevista per martedì 22 dicembre in serata. Tra le modifiche approvate in commissione, secondo Adnkronos e AGI, c’è l’emendamento del governo su «Quota 64» per l’uscita anticipata dal lavoro.',
+      en: 'According to ANSA and Adnkronos, on 19 December, after an overnight voting session (about 17 hours according to Adnkronos), the Chamber’s Budget Committee gave the rapporteurs Angelo Rossi (FdI), Alberto Gusmeroli (Lega), Mauro D’Attis (FI) and Francesco Saverio Romano (Nm) the mandate to report the budget law to the floor. According to ANSA, the text reaches the Chamber floor on Sunday 20 December at 4 pm; according to Adnkronos, the vote is expected to end on Tuesday 22 December in the evening. Among the changes approved in committee, according to Adnkronos and AGI, is the government amendment on “Quota 64” for early retirement.',
+    },
+    points: [
+      { it: 'Secondo Adnkronos e AGI, Quota 64 consente l’uscita a chi entro il 31 dicembre 2026 ha almeno 64 anni di età e 39 anni di contributi (38 per le donne), con il calcolo interamente contributivo; secondo Adnkronos, la richiesta si può presentare da aprile 2027, con decorrenza della pensione non prima del 1° maggio 2027, e la platea stimata è di circa 40.000 persone.', en: 'According to Adnkronos and AGI, Quota 64 allows retirement for people who by 31 December 2026 are at least 64 years old and have 39 years of contributions (38 for women), with the pension calculated entirely on the contribution-based method; according to Adnkronos, applications can be filed from April 2027, with the pension starting no earlier than 1 May 2027, and about 40,000 people are expected to be eligible.' },
+      { it: 'Secondo AGI, un emendamento del governo attenua il taglio della rivalutazione delle pensioni: piena fino a quattro volte il minimo, al 90% tra quattro e cinque volte (prima 85%) e al 60% tra cinque e sei volte (prima 53%).', en: 'According to AGI, a government amendment softens the cut to pension indexation: full up to four times the minimum pension, 90% between four and five times (previously 85%) and 60% between five and six times (previously 53%).' },
+      { it: 'Secondo AGI, il ministro dell’Economia Giancarlo Giorgetti ripete che «la coperta è corta», mentre le opposizioni parlano di «manovra elettorale» che «non affronta i nodi strutturali».', en: 'According to AGI, Economy Minister Giancarlo Giorgetti repeats that “the blanket is short” (resources are limited), while the opposition parties call it an “electoral budget” that “does not tackle the structural problems”.' },
+      { it: 'Secondo Adnkronos, la commissione ha approvato anche la stabilizzazione dei ricercatori precari e un fondo di 10 milioni l’anno dal 2027 per i grandi ustionati.', en: 'According to Adnkronos, the committee also approved the stabilisation of fixed-term researchers and a fund of 10 million a year from 2027 for people with severe burns.' },
+    ],
+    question: {
+      it: 'Secondo te, quali criteri dovrebbero guidare le regole per l’uscita anticipata dal lavoro?',
+      en: 'In your view, what criteria should guide the rules for early retirement?',
+    },
+    links: [
+      { label: { it: 'ANSA: ok della commissione Bilancio alla manovra, domani in Aula (19/12)', en: 'ANSA: Budget Committee approves the budget, on the floor tomorrow (19/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/flash/2026/12/19/-ok-della-commissione-bilancio-alla-manovra-domani-in-aula-_32c52376-24a7-4d5f-b692-2bc6eb76ab64.html' },
+      { label: { it: 'Adnkronos: seduta fiume alla Camera, via libera a Quota 64 da maggio e condono con silenzio-assenso (19/12)', en: 'Adnkronos: marathon session at the Chamber, Quota 64 from May and tacit-consent amnesty approved (19/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/economia/manovra-camera-quota-64-misure-oggi_iN3LZZtMxtp1w0U0Xi25m' },
+      { label: { it: 'AGI: manovra, passa il condono con il silenzio-assenso, ok quota 64 (19/12)', en: 'AGI: budget, tacit-consent amnesty passes, Quota 64 approved (19/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/economia/news/2026-12-19/manovra-pensione-condono-misure-40506903/' },
+      { label: { it: 'Camera dei deputati: dossier sulla legge di bilancio 2027 (documento ufficiale)', en: 'Chamber of Deputies: dossier on the 2027 budget law (official document)' }, host: 'temi.camera.it', url: 'https://temi.camera.it/leg19/dossier/OCD18-23875/legge-bilancio-2027-profili-finanziari-vol-1.html' },
+    ],
+    checked: '2026-12-20',
+  },
+  {
     id: '2026-12-19-manovra-condono-silenzio-assenso',
     date: '2026-12-19',
     area: { it: 'Legge di bilancio', en: 'Budget law' },
