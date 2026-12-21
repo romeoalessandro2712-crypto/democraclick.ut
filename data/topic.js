@@ -9,6 +9,36 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-21-manovra-fiducia-camera',
+    date: '2026-12-21',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Manovra: il governo pone la questione di fiducia alla Camera dopo sette correzioni in commissione Bilancio; voto finale atteso martedì',
+      en: 'Budget: the government calls a confidence vote in the Chamber after seven corrections in the Budget Committee; final vote expected on Tuesday',
+    },
+    summary: {
+      it: 'Secondo ANSA, Adnkronos e AGI, il 20 dicembre il governo ha posto la questione di fiducia sulla legge di bilancio nell’Aula della Camera; secondo ANSA e AGI l’ha posta il ministro per i Rapporti con il Parlamento Luca Ciriani, e secondo Adnkronos e AGI riguarda l’articolo 1. Secondo AGI, prima della fiducia il testo è tornato in commissione Bilancio per sette correzioni, tra problemi di copertura finanziaria ed errori di stesura. Secondo le tre agenzie, la votazione per appello nominale sulla fiducia è prevista lunedì 21 dicembre in serata e il voto finale martedì 22 dicembre; secondo ANSA e Adnkronos, poi il testo passa al Senato.',
+      en: 'According to ANSA, Adnkronos and AGI, on 20 December the government called a confidence vote on the budget law on the Chamber floor; according to ANSA and AGI it was called by the Minister for Relations with Parliament, Luca Ciriani, and according to Adnkronos and AGI it concerns article 1. According to AGI, before the confidence vote the text went back to the Budget Committee for seven corrections, involving funding-coverage problems and drafting errors. According to the three agencies, the roll-call vote on confidence is expected on the evening of Monday 21 December and the final vote on Tuesday 22 December; according to ANSA and Adnkronos, the text then goes to the Senate.',
+    },
+    points: [
+      { it: 'Secondo Adnkronos e AGI, il sottosegretario all’Economia Federico Freni ha illustrato in Aula le correzioni; tra queste, secondo Adnkronos e AGI, la norma sulle indennità di sindaci e vicesindaci delle Province autonome di Trento e Bolzano, risultata parzialmente scoperta, viene stralciata e, secondo Adnkronos, il governo «si impegna a finanziarla in un prossimo provvedimento».', en: 'According to Adnkronos and AGI, Undersecretary for the Economy Federico Freni explained the corrections on the floor; among them, according to Adnkronos and AGI, the provision on the allowances of mayors and deputy mayors in the autonomous provinces of Trento and Bolzano, found to be partly without funding, is removed and, according to Adnkronos, the government “commits to funding it in a future measure”.' },
+      { it: 'Secondo AGI, Maria Cecilia Guerra (PD) ha contestato che l’emendamento sulla rottamazione sia arrivato «alle 6.20 di sabato mattina» e sia stato visto «trenta secondi prima di votarlo»; Daniela Torto (M5S) ha parlato di «incapacità di questo governo di fare due o tre cose insieme».', en: 'According to AGI, Maria Cecilia Guerra (PD) objected that the amendment on the tax-debt settlement arrived “at 6.20 on Saturday morning” and was seen “thirty seconds before voting on it”; Daniela Torto (M5S) spoke of “this government’s inability to do two or three things at once”.' },
+      { it: 'Secondo AGI, sul condono il relatore Angelo Rossi (FdI) afferma che «non ci sono nuovi condoni» e che il silenzio-assenso sulle domande pendenti è «una grande operazione di semplificazione amministrativa»; la riapertura dei termini del 2003 per la Campania è rimasta fuori dalla manovra.', en: 'According to AGI, on the building amnesty the rapporteur Angelo Rossi (FdI) says that “there are no new amnesties” and that tacit consent for pending applications is “a major administrative simplification”; reopening the 2003 deadline for Campania was left out of the budget.' },
+      { it: 'Secondo Adnkronos, dopo il voto della Camera il via libera definitivo del Senato è previsto per il 30 dicembre.', en: 'According to Adnkronos, after the Chamber vote the Senate’s final approval is expected on 30 December.' },
+    ],
+    question: {
+      it: 'Secondo te, come si dovrebbe bilanciare la rapidità nell’approvare la legge di bilancio con il tempo per esaminarne le modifiche?',
+      en: 'In your view, how should speed in passing the budget law be balanced with time to examine its changes?',
+    },
+    links: [
+      { label: { it: 'ANSA: il governo pone la fiducia in Aula alla Camera sulla manovra, martedì il voto finale (20/12)', en: 'ANSA: the government calls a confidence vote on the budget in the Chamber, final vote on Tuesday (20/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/flash/2026/12/20/il-governo-pone-la-fiducia-in-aula-alla-camera-sulla-manovra-martedi-il-voto_981cf582-23f6-46f8-a0b3-5b30d52d46c1.html' },
+      { label: { it: 'Adnkronos: manovra, il governo pone la fiducia, martedì il voto (20/12)', en: 'Adnkronos: budget, the government calls a confidence vote, vote on Tuesday (20/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/politica/manovra-governo-fiducia-camera-misure_1gIlbmROC2DoFIpae5rkVN' },
+      { label: { it: 'AGI: manovra, il governo pone la fiducia e si riapre il caso condono (20/12)', en: 'AGI: budget, the government calls a confidence vote and the amnesty issue reopens (20/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/politica/news/2026-12-20/manovra-governo-fiducia-condono-40523712/' },
+      { label: { it: 'Camera dei deputati: dossier sulla legge di bilancio 2027 (documento ufficiale)', en: 'Chamber of Deputies: dossier on the 2027 budget law (official document)' }, host: 'temi.camera.it', url: 'https://temi.camera.it/leg19/dossier/OCD18-23875/legge-bilancio-2027-profili-finanziari-vol-1.html' },
+    ],
+    checked: '2026-12-21',
+  },
+  {
     id: '2026-12-20-manovra-aula-quota-64',
     date: '2026-12-20',
     area: { it: 'Legge di bilancio', en: 'Budget law' },
