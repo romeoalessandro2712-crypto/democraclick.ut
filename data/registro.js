@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-22', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sull’approvazione della fiducia alla Camera sulla legge di bilancio (216 sì, 134 no, 4 astenuti), con il voto finale in prima lettura atteso il 22 dicembre, e sulla revisione annunciata della norma sullo stipendio su conto monointestato, dalle fonti ANSA, AGI e Adnkronos del 21 dicembre. Sondaggi invariati: la Supermedia del 17 dicembre non è stata ancora letta per intero, quindi resta quella del 10 dicembre.',
+      en: 'New topic of the day on the Chamber passing the confidence vote on the budget law (216 in favour, 134 against, 4 abstentions), with the first-reading final vote expected on 22 December, and on the announced revision of the rule on paying wages into a single-holder account, from ANSA, AGI and Adnkronos reports of 21 December. Polls unchanged: the 17 December Supermedia still could not be read in full, so the 10 December one stays.',
+    },
+    link: `${REPORTS}2026-12-22.md`,
+  },
+  {
     date: '2026-12-21', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sulla questione di fiducia posta dal governo alla Camera sulla legge di bilancio, dopo sette correzioni in commissione Bilancio, con voto finale atteso martedì 22 dicembre, dalle fonti ANSA, Adnkronos e AGI del 20 dicembre. Sondaggi invariati: la Supermedia del 17 dicembre non è stata ancora letta per intero, quindi resta quella del 10 dicembre.',

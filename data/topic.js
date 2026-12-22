@@ -9,6 +9,35 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-22-manovra-fiducia-approvata-conto-stipendio',
+    date: '2026-12-22',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Manovra: la Camera vota la fiducia con 216 sì; oggi il voto finale in prima lettura. Il ministero del Lavoro annuncia la revisione della norma sullo stipendio su conto monointestato',
+      en: 'Budget: the Chamber passes the confidence vote with 216 in favour; the first-reading final vote is today. The Labour Ministry says the rule on paying wages into a single-holder account will be revised',
+    },
+    summary: {
+      it: 'Secondo ANSA, AGI e Adnkronos, il 21 dicembre la Camera ha approvato la questione di fiducia posta dal governo sulla legge di bilancio con 216 voti favorevoli, 134 contrari e 4 astenuti. Secondo AGI e Adnkronos, la seduta riprende il 22 dicembre alle 9 con le votazioni sugli ordini del giorno e il voto finale sulla manovra in prima lettura è previsto in serata; secondo AGI, poi il testo passa al Senato per la seconda lettura.',
+      en: 'According to ANSA, AGI and Adnkronos, on 21 December the Chamber passed the confidence vote called by the government on the budget law, with 216 votes in favour, 134 against and 4 abstentions. According to AGI and Adnkronos, the sitting resumes on 22 December at 9 am with votes on the orders of the day, and the first-reading final vote on the budget is expected in the evening; according to AGI, the text then goes to the Senate for its second reading.',
+    },
+    points: [
+      { it: 'Secondo Adnkronos, tra le modifiche approvate c’è l’obbligo di accreditare lo stipendio su un conto intestato solo al lavoratore, escludendo i conti cointestati, con sanzioni per il datore di lavoro da 1.000 a 5.000 euro; secondo Adnkronos la norma è collegata all’emendamento riformulato di Azione, a firma di Elena Bonetti, sull’indipendenza economica delle donne.', en: 'According to Adnkronos, the approved changes include an obligation to pay wages into an account held only by the worker, excluding joint accounts, with fines for the employer of 1,000 to 5,000 euros; according to Adnkronos the rule is linked to Azione’s reworded amendment, signed by Elena Bonetti, on women’s economic independence.' },
+      { it: 'Secondo Adnkronos, fonti del ministero del Lavoro fanno sapere che la norma «verrà rivista nel primo provvedimento utile e comunque prima che dispieghi piena efficacia»; secondo ANSA, il ministero del Lavoro intende riscriverla «nel primo provvedimento utile».', en: 'According to Adnkronos, Labour Ministry sources say the rule “will be revised in the first available measure and in any case before it takes full effect”; according to ANSA, the Labour Ministry intends to rewrite it “in the first available measure”.' },
+      { it: 'Secondo ANSA, Stefano Benigni (FI) afferma che imporre per legge l’accredito su un conto monointestato «significa introdurre una misura statalista»; secondo ANSA, Elena Bonetti (Azione) sostiene che il governo avrà sei mesi per garantire la gratuità del conto, già prevista nel testo originario.', en: 'According to ANSA, Stefano Benigni (FI) says that requiring by law that wages be paid into a single-holder account “means introducing a statist measure”; according to ANSA, Elena Bonetti (Azione) argues that the government will have six months to guarantee the account is free of charge, as already provided in the original text.' },
+    ],
+    question: {
+      it: 'Secondo te, quali strumenti possono sostenere l’autonomia economica delle persone senza limitare le scelte delle famiglie su come gestire i propri soldi?',
+      en: 'In your view, which tools can support people’s economic independence without limiting families’ choices on how to manage their money?',
+    },
+    links: [
+      { label: { it: 'ANSA: la manovra incassa la fiducia, dietrofront sui conti cointestati per le donne (21/12)', en: 'ANSA: the budget wins the confidence vote, U-turn on joint accounts for women (21/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/politica/2026/12/21/la-manovra-incassa-la-fiducia-dietrofront-sui-conti-cointestati-per-le-donne_501f9958-d2f2-4d5d-8060-48243afb86d5.html' },
+      { label: { it: 'AGI: manovra, la Camera approva la fiducia con 216 sì (21/12)', en: 'AGI: budget, the Chamber passes the confidence vote with 216 in favour (21/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/economia/news/2026-12-21/manovra-camera-fiducia-senato-40545247/' },
+      { label: { it: 'Adnkronos: manovra 2027, via libera della Camera alla fiducia; stop stipendio in conto cointestato, misura sarà rivista (21/12)', en: 'Adnkronos: 2027 budget, Chamber approves confidence; wages-into-joint-account ban to be revised (21/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/economia/manovra-2027-stop-stipendio-in-conto-cointestato-come-funziona_6bpUx8Hbk4DcSrenZ9pA6C' },
+      { label: { it: 'Camera dei deputati: dossier sulla legge di bilancio 2027 (documento ufficiale)', en: 'Chamber of Deputies: dossier on the 2027 budget law (official document)' }, host: 'temi.camera.it', url: 'https://temi.camera.it/leg19/dossier/OCD18-23875/legge-bilancio-2027-profili-finanziari-vol-1.html' },
+    ],
+    checked: '2026-12-22',
+  },
+  {
     id: '2026-12-21-manovra-fiducia-camera',
     date: '2026-12-21',
     area: { it: 'Legge di bilancio', en: 'Budget law' },
