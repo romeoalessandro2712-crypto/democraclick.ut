@@ -9,6 +9,35 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-23-manovra-approvata-camera-prima-lettura',
+    date: '2026-12-23',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Manovra: la Camera approva la legge di bilancio in prima lettura con 210 sì e 139 no; il testo passa al Senato',
+      en: 'Budget: the Chamber passes the budget law at first reading with 210 in favour and 139 against; the text goes to the Senate',
+    },
+    summary: {
+      it: 'Secondo ANSA e Adnkronos, il 22 dicembre la Camera ha approvato la legge di bilancio con 210 voti favorevoli e 139 contrari; secondo le due agenzie il testo passa ora all’esame del Senato, secondo Adnkronos per la seconda lettura. Secondo ANSA, prima del voto finale il governo ha dato parere favorevole, con riformulazione, a un ordine del giorno di FdI sulla norma che obbliga ad accreditare lo stipendio su conti correnti singoli e non cointestati.',
+      en: 'According to ANSA and Adnkronos, on 22 December the Chamber passed the budget law with 210 votes in favour and 139 against; according to both agencies the text now goes to the Senate, according to Adnkronos for its second reading. According to ANSA, before the final vote the government gave a favourable opinion, with rewording, to an FdI order of the day on the rule requiring wages to be paid into single, non-joint current accounts.',
+    },
+    points: [
+      { it: 'Secondo ANSA, l’ordine del giorno presentato da Grazia Di Maggio, accolto dal governo con riformulazione, chiede di esaminare subito gli effetti concreti della norma e di valutare un’interpretazione che consenta, ferme restando le finalità di contrasto alla violenza economica, l’accredito dello stipendio su un conto congiunto per la gestione del bilancio familiare e il risparmio per i figli.', en: 'According to ANSA, the order of the day tabled by Grazia Di Maggio, accepted by the government with rewording, asks it to examine the rule’s practical effects now and to consider an interpretation that would allow, while keeping the aim of countering economic violence, wages to be paid into a joint account for managing the household budget and saving for children.' },
+      { it: 'Secondo Adnkronos, il viceministro dell’Economia Maurizio Leo afferma: «Abbiamo risolto un sacco di problemi, siamo venuti incontro al ceto medio».', en: 'According to Adnkronos, Deputy Economy Minister Maurizio Leo says: “We solved a lot of problems, we met the needs of the middle class”.' },
+      { it: 'Secondo ANSA, durante l’esame degli ordini del giorno Maria Cecilia Guerra (PD) ha detto: «Questa è una operazione che in passato si chiamava in maniera trasparente “legge mancia”»; Marco Grimaldi (AVS) ha detto: «Dite che non ci sono soldi per sanità, salari e scuola».', en: 'According to ANSA, during the examination of the orders of the day Maria Cecilia Guerra (PD) said: “This is an operation that in the past was openly called a ‘handout law’”; Marco Grimaldi (AVS) said: “You say there is no money for health, wages and schools”.' },
+    ],
+    question: {
+      it: 'Secondo te, che cosa dovrebbe esaminare con più attenzione il Senato nella seconda lettura della legge di bilancio?',
+      en: 'In your view, what should the Senate examine most carefully in the second reading of the budget law?',
+    },
+    links: [
+      { label: { it: 'ANSA: la Camera approva la manovra con 210 sì, il testo passa al Senato (22/12)', en: 'ANSA: the Chamber passes the budget with 210 in favour, the text goes to the Senate (22/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/topnews/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_ead39e19-ac11-431c-94bf-13899e5fce50.html' },
+      { label: { it: 'ANSA: manovra, ok all’ordine del giorno di FdI per modificare la norma su conti correnti cointestati (22/12)', en: 'ANSA: budget, FdI order of the day to change the rule on joint current accounts approved (22/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/politica/2026/12/22/manovra-ok-allordine-del-giorno-di-fdi-per-modificare-la-norma-su-conti-correnti_9a425946-2477-443a-9d44-2f16347a45b5.html' },
+      { label: { it: 'Adnkronos: manovra, via libera della Camera con 210 sì; ora la palla passa al Senato (22/12)', en: 'Adnkronos: budget, the Chamber approves with 210 in favour; now it is the Senate’s turn (22/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/economia/manovra-2027-voto-finale-camera_2OpjQv24ZLHMCDrDQSWzK5' },
+      { label: { it: 'Camera dei deputati: dossier sulla legge di bilancio 2027 (documento ufficiale)', en: 'Chamber of Deputies: dossier on the 2027 budget law (official document)' }, host: 'temi.camera.it', url: 'https://temi.camera.it/leg19/dossier/OCD18-23875/legge-bilancio-2027-profili-finanziari-vol-1.html' },
+    ],
+    checked: '2026-12-23',
+  },
+  {
     id: '2026-12-22-manovra-fiducia-approvata-conto-stipendio',
     date: '2026-12-22',
     area: { it: 'Legge di bilancio', en: 'Budget law' },
