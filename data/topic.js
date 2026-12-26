@@ -9,6 +9,36 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-26-decreto-milleproroghe-cdm',
+    date: '2026-12-26',
+    area: { it: 'Decreti del governo', en: 'Government decrees' },
+    title: {
+      it: 'Milleproroghe: il Consiglio dei ministri approva il decreto-legge sui termini normativi',
+      en: '“Milleproroghe”: the Council of Ministers approves the decree-law on statutory deadlines',
+    },
+    summary: {
+      it: 'Secondo ANSA, AGI e Adnkronos, il 22 dicembre il Consiglio dei ministri ha approvato il cosiddetto decreto Milleproroghe; secondo ANSA, nella stessa riunione è stata approvata anche la Nota di variazione al bilancio. Secondo Adnkronos, che cita la nota di Palazzo Chigi, il decreto-legge, approvato su proposta della presidente del Consiglio Giorgia Meloni, «introduce disposizioni urgenti in materia di termini normativi».',
+      en: 'According to ANSA, AGI and Adnkronos, on 22 December the Council of Ministers approved the so-called “Milleproroghe” decree; according to ANSA, the Budget variation note was also approved at the same meeting. According to Adnkronos, which quotes the Palazzo Chigi note, the decree-law, approved on the proposal of Prime Minister Giorgia Meloni, “introduces urgent provisions on statutory deadlines”.',
+    },
+    points: [
+      { it: 'Secondo Adnkronos e AGI, la validità della carta d’identità in formato cartaceo è prorogata al 31 dicembre 2027.', en: 'According to Adnkronos and AGI, the validity of the paper identity card is extended to 31 December 2027.' },
+      { it: 'Secondo Adnkronos e AGI, anche per il 2027 non si applica l’aggiornamento biennale degli importi delle multe del codice della strada.', en: 'According to Adnkronos and AGI, the two-yearly update of highway code fine amounts will not apply in 2027 either.' },
+      { it: 'Secondo Adnkronos, in esecuzione di pronunce del Consiglio di Stato e del TAR del Lazio sono adeguate le retribuzioni dei magistrati, con il pagamento delle somme dovute entro il 31 dicembre 2027; secondo AGI, che si basa sull’ultima bozza disponibile, la copertura è stimata in 727 milioni di euro per il 2027.', en: 'According to Adnkronos, in execution of rulings by the Council of State and the Lazio Regional Administrative Court, magistrates’ pay is adjusted, with the sums due paid by 31 December 2027; according to AGI, which relies on the latest available draft, the cost is estimated at 727 million euro for 2027.' },
+      { it: 'Secondo Adnkronos, la responsabilità penale degli esercenti le professioni sanitarie resta limitata ai casi di colpa grave nelle situazioni di grave carenza di personale, e l’assistenza sanitaria agli sfollati dall’Ucraina è assicurata fino al 31 dicembre 2027.', en: 'According to Adnkronos, the criminal liability of health professionals remains limited to cases of gross negligence in situations of severe staff shortage, and healthcare for people displaced from Ukraine is guaranteed until 31 December 2027.' },
+      { it: 'Secondo Adnkronos, le risorse della carta del docente aumentano di 55 milioni di euro per il 2027 e il termine entro cui gli elettori residenti all’estero possono optare per il voto in Italia è prorogato al decimo giorno successivo all’indizione delle votazioni.', en: 'According to Adnkronos, funding for the teacher card rises by 55 million euro for 2027, and the deadline for voters living abroad to opt to vote in Italy is extended to the tenth day after the election is called.' },
+    ],
+    question: {
+      it: 'Secondo te, quali proroghe contenute nel decreto Milleproroghe meritano più attenzione durante l’esame in Parlamento?',
+      en: 'In your view, which extensions in the “Milleproroghe” decree deserve the most attention during its examination in Parliament?',
+    },
+    links: [
+      { label: { it: 'ANSA: via libera del Consiglio dei ministri al decreto Milleproroghe (22/12)', en: 'ANSA: the Council of Ministers approves the “Milleproroghe” decree (22/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/politica/2026/12/22/via-libera-del-consiglio-dei-ministri-al-decreto-milleproroghe_81a03c3a-43ef-478c-a666-ec96da27850d.html' },
+      { label: { it: 'AGI: Milleproroghe, stop aumenti delle multe e arretrati ai magistrati (22/12)', en: 'AGI: “Milleproroghe”, fine increases halted and magistrates’ arrears (22/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/economia/news/2026-12-22/milleproroghe-multe-medici-magistrati-40572348/' },
+      { label: { it: 'Adnkronos: decreto Milleproroghe, ok del Cdm, le misure (22/12)', en: 'Adnkronos: “Milleproroghe” decree approved by the Council of Ministers, the measures (22/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/politica/dl-milleproroghe-misure_7f007G1XHdZ9Zx9U4kMEYG' },
+    ],
+    checked: '2026-12-26',
+  },
+  {
     id: '2026-12-23-manovra-approvata-camera-prima-lettura',
     date: '2026-12-23',
     area: { it: 'Legge di bilancio', en: 'Budget law' },

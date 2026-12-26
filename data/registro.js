@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-26', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sul decreto Milleproroghe approvato dal Consiglio dei ministri il 22 dicembre (carta d’identità cartacea, multe stradali, retribuzioni dei magistrati e altre proroghe), dalle fonti ANSA, AGI e Adnkronos del 22 dicembre. Sondaggi invariati: la Supermedia del 17 dicembre non è stata ancora letta per intero, quindi resta quella del 10 dicembre.',
+      en: 'New topic of the day on the “Milleproroghe” decree approved by the Council of Ministers on 22 December (paper identity card, traffic fines, magistrates’ pay and other extensions), from ANSA, AGI and Adnkronos reports of 22 December. Polls unchanged: the 17 December Supermedia still could not be read in full, so the 10 December one stays.',
+    },
+    link: `${REPORTS}2026-12-26.md`,
+  },
+  {
     date: '2026-12-23', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sull’approvazione della legge di bilancio alla Camera in prima lettura (210 sì, 139 no) e sull’ordine del giorno di FdI accolto dal governo sulla norma relativa allo stipendio su conto non cointestato, dalle fonti ANSA e Adnkronos del 22 dicembre. Sondaggi invariati: la Supermedia del 17 dicembre non è stata ancora letta per intero, quindi resta quella del 10 dicembre.',
