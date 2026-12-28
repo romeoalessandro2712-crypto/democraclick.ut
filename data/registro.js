@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-28', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sull’esame della legge di bilancio al Senato (Aula dal 28 dicembre, fiducia e voto finale attesi il 29), dalle fonti ANSA e Adnkronos del 27 dicembre. Sondaggi e schede dei partiti invariati.',
+      en: 'New topic of the day on the Senate’s examination of the budget law (floor debate from 28 December, confidence vote and final vote expected on the 29th), from ANSA and Adnkronos reports of 27 December. Polls and party cards unchanged.',
+    },
+    link: `${REPORTS}2026-12-28.md`,
+  },
+  {
     date: '2026-12-26', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sul decreto Milleproroghe approvato dal Consiglio dei ministri il 22 dicembre (carta d’identità cartacea, multe stradali, retribuzioni dei magistrati e altre proroghe), dalle fonti ANSA, AGI e Adnkronos del 22 dicembre. Sondaggi invariati: la Supermedia del 17 dicembre non è stata ancora letta per intero, quindi resta quella del 10 dicembre.',

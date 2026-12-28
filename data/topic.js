@@ -9,6 +9,34 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-28-manovra-senato-seconda-lettura',
+    date: '2026-12-28',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Legge di bilancio al Senato: esame in Aula e voto finale atteso il 29 dicembre',
+      en: 'Budget law in the Senate: floor debate and final vote expected on 29 December',
+    },
+    summary: {
+      it: 'Secondo ANSA e Adnkronos, dopo l’approvazione alla Camera la legge di bilancio è all’esame del Senato: il 27 dicembre la commissione Bilancio ha avviato la discussione generale e il testo è atteso in Aula il 28 dicembre alle 15. Secondo ANSA, il via libera deve arrivare entro il 31 dicembre per evitare l’esercizio provvisorio e non sono previste ulteriori modifiche al testo.',
+      en: 'According to ANSA and Adnkronos, after its approval in the Chamber the budget law is being examined by the Senate: on 27 December the Budget committee began the general debate, and the text is expected on the Senate floor on 28 December at 3 pm. According to ANSA, approval must come by 31 December to avoid provisional budget management (“esercizio provvisorio”), and no further changes to the text are expected.',
+    },
+    points: [
+      { it: 'Secondo Adnkronos, martedì 29 dicembre è prevista la fiducia sulla prima sezione, con la chiama dalle 12.30 circa, seguita dalla votazione finale sul disegno di legge di bilancio nel suo complesso.', en: 'According to Adnkronos, a confidence vote on the first section is scheduled for Tuesday 29 December, with the roll call from about 12:30, followed by the final vote on the budget bill as a whole.' },
+      { it: 'Secondo Adnkronos, le opposizioni ripropongono al Senato gli stessi 18 emendamenti unitari depositati alla Camera.', en: 'According to Adnkronos, the opposition parties are re-tabling in the Senate the same 18 joint amendments they filed in the Chamber.' },
+      { it: 'Secondo Adnkronos, per le opposizioni Francesco Boccia, presidente dei senatori del PD, parla di «un fallimento» e Raffaella Paita, presidente dei senatori di Italia Viva, afferma che «il bilancio è il nulla».', en: 'According to Adnkronos, for the opposition Francesco Boccia, leader of the PD senators, calls it “a failure”, and Raffaella Paita, leader of the Italia Viva senators, says “the budget is nothing”.' },
+      { it: 'Secondo Adnkronos, per la maggioranza Filippo Melchiorre (FdI), vicepresidente della commissione Finanze, afferma che «la manovra nazionale non si limita alla riduzione dell’Irpef» e cita l’imposta del 5% sugli aumenti salariali e la soglia del regime forfettario portata a 100.000 euro.', en: 'According to Adnkronos, for the majority Filippo Melchiorre (FdI), deputy chair of the Finance committee, says “the national budget does not stop at cutting personal income tax (Irpef)” and cites the 5% tax on pay rises and the flat-rate scheme threshold raised to 100,000 euro.' },
+    ],
+    question: {
+      it: 'Secondo te, quali aspetti della legge di bilancio sarebbe utile spiegare meglio ai cittadini prima del voto finale?',
+      en: 'In your view, which aspects of the budget law would be worth explaining better to citizens before the final vote?',
+    },
+    links: [
+      { label: { it: 'ANSA: la manovra blindata all’esame della commissione Bilancio del Senato (27/12)', en: 'ANSA: the locked budget law before the Senate Budget committee (27/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html' },
+      { label: { it: 'Adnkronos: la manovra arriva in Senato per l’ok finale (27/12)', en: 'Adnkronos: the budget law reaches the Senate for final approval (27/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/politica/manovra-arriva-in-senato-per-ok-finale_6DUd1jEzPpYGm18iQsPAhL' },
+    ],
+    checked: '2026-12-28',
+  },
+  {
     id: '2026-12-26-decreto-milleproroghe-cdm',
     date: '2026-12-26',
     area: { it: 'Decreti del governo', en: 'Government decrees' },
