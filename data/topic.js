@@ -9,6 +9,36 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-29-manovra-fiducia-senato',
+    date: '2026-12-29',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Legge di bilancio: il governo pone la fiducia al Senato, voto finale atteso il 29 dicembre',
+      en: 'Budget law: the government calls a confidence vote in the Senate, final vote expected on 29 December',
+    },
+    summary: {
+      it: 'Secondo ANSA, la sera del 28 dicembre il governo ha posto la questione di fiducia sulla manovra in Aula al Senato. Secondo ANSA e AGI, il testo, già approvato dalla Camera il 22 dicembre, è arrivato in Aula senza mandato al relatore; il voto di fiducia e il voto finale per il via libera definitivo alla legge di bilancio sono attesi il 29 dicembre.',
+      en: 'According to ANSA, on the evening of 28 December the government called a confidence vote on the budget law on the Senate floor. According to ANSA and AGI, the text, already approved by the Chamber on 22 December, reached the floor without a mandate to the rapporteur; the confidence vote and the final vote for definitive approval of the budget law are expected on 29 December.',
+    },
+    points: [
+      { it: 'Secondo ANSA e Adnkronos, il 29 dicembre dalle 11 sono previste le dichiarazioni di voto in diretta televisiva e, dalle 12.30 circa, la chiama per appello nominale dei senatori; a seguire il voto finale sul provvedimento.', en: 'According to ANSA and Adnkronos, on 29 December voting statements are scheduled live on television from 11 am and, from about 12:30, the roll call of senators; the final vote on the bill follows.' },
+      { it: 'Secondo ANSA e AGI, le opposizioni hanno riproposto al Senato gli stessi 18 emendamenti unitari depositati alla Camera.', en: 'According to ANSA and AGI, the opposition parties re-tabled in the Senate the same 18 joint amendments they had filed in the Chamber.' },
+      { it: 'Secondo AGI, da parte della maggioranza non c’è stata nessuna richiesta di modifiche al testo.', en: 'According to AGI, the majority made no request to change the text.' },
+      { it: 'Secondo ANSA, si tratta dell’ultima legge di bilancio di questa legislatura.', en: 'According to ANSA, this is the last budget law of the current parliamentary term.' },
+    ],
+    question: {
+      it: 'Secondo te, come dovrebbe essere spiegato ai cittadini il contenuto della legge di bilancio una volta approvata in via definitiva?',
+      en: 'In your view, how should the content of the budget law be explained to citizens once it is definitively approved?',
+    },
+    links: [
+      { label: { it: 'ANSA: il governo pone la fiducia in Aula al Senato sulla manovra (28/12)', en: 'ANSA: the government calls a confidence vote on the budget law in the Senate (28/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/topnews/2026/12/28/il-governo-pone-la-fiducia-in-aula-al-senato-sulla-manovra-domani-lok-finale_0c92149a-ea86-49b2-a76f-99fdaefda610.html' },
+      { label: { it: 'ANSA: ultima battaglia in Aula sulla manovra (28/12)', en: 'ANSA: last battle on the floor over the budget law (28/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/politica/2026/12/28/ultima-battaglia-in-aula-sulla-manovra.-le-opposizioni-allattacco_51b4b396-9a09-46cf-86ae-0467a1fd9dee.html' },
+      { label: { it: 'AGI: la legge di bilancio approda in Senato, fiducia il 29 (28/12)', en: 'AGI: the budget law reaches the Senate floor, confidence vote on the 29th (28/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/politica/news/2026-12-28/legge-bilancio-fiducia-marted--40678225/' },
+      { label: { it: 'Adnkronos: il calendario dei lavori del Senato sulla manovra (24/12)', en: 'Adnkronos: the Senate schedule for the budget law (24/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/politica/manovra-2027-senato-calendario-lavori_4368wbfbKDfndxVVUEqNMy' },
+    ],
+    checked: '2026-12-29',
+  },
+  {
     id: '2026-12-28-manovra-senato-seconda-lettura',
     date: '2026-12-28',
     area: { it: 'Legge di bilancio', en: 'Budget law' },
