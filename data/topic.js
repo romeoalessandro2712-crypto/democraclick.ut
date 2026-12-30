@@ -9,6 +9,37 @@
 
 export const TOPICS = [
   {
+    id: '2026-12-30-manovra-approvata-senato',
+    date: '2026-12-30',
+    area: { it: 'Legge di bilancio', en: 'Budget law' },
+    title: {
+      it: 'Legge di bilancio: il Senato la approva in via definitiva, la manovra è legge',
+      en: 'Budget law: the Senate gives final approval, the budget is now law',
+    },
+    summary: {
+      it: 'Secondo ANSA, AGI e Adnkronos, il 29 dicembre il Senato ha approvato in via definitiva la legge di bilancio con 107 voti favorevoli, 60 contrari e nessun astenuto. Secondo ANSA e AGI, poco prima il governo aveva ottenuto la fiducia con 112 sì e 66 no. Secondo ANSA, il testo, in seconda lettura a Palazzo Madama, è ora legge.',
+      en: 'According to ANSA, AGI and Adnkronos, on 29 December the Senate gave final approval to the budget law with 107 votes in favour, 60 against and no abstentions. According to ANSA and AGI, shortly before, the government had won the confidence vote with 112 yes and 66 no. According to ANSA, the text, at its second reading in the Senate, is now law.',
+    },
+    points: [
+      { it: 'Secondo AGI, l’aliquota Irpef del 33% si applicherà ai redditi compresi tra 28mila e 55mila euro.', en: 'According to AGI, the 33% personal income tax (Irpef) rate will apply to incomes between 28,000 and 55,000 euros.' },
+      { it: 'Secondo AGI, è previsto un pensionamento anticipato sperimentale (“Quota 64”) per chi abbia maturato entro il 31 dicembre 2026 almeno 64 anni di età e 39 anni di contributi per gli uomini o 38 per le donne.', en: 'According to AGI, an experimental early retirement scheme (“Quota 64”) is introduced for those who, by 31 December 2026, have reached at least 64 years of age and 39 years of contributions for men or 38 for women.' },
+      { it: 'Secondo Adnkronos, la manovra prevede lo stop al pagamento del bollo per le auto fino a 80 kW.', en: 'According to Adnkronos, the budget law ends the vehicle tax (“bollo”) for cars up to 80 kW.' },
+      { it: 'Secondo Adnkronos, la presidente del Consiglio Giorgia Meloni l’ha definita “una manovra seria e responsabile che affronta un contesto complesso”, aggiungendo: “Sappiamo che c’è ancora molto da fare”.', en: 'According to Adnkronos, Prime Minister Giorgia Meloni described it as “a serious and responsible budget that faces a complex context”, adding: “We know there is still much to do” (quotes translated from Italian).' },
+      { it: 'Secondo ANSA, il capogruppo del PD Francesco Boccia ha dichiarato: “Alla prima manovra si poteva discutere dell’eredità ricevuta. Alla quinta si deve rispondere dell’eredità che si lascia”.', en: 'According to ANSA, PD group leader Francesco Boccia said: “At the first budget one could discuss the legacy received. At the fifth one must answer for the legacy one leaves” (quote translated from Italian).' },
+    ],
+    question: {
+      it: 'Secondo te, quali misure della legge di bilancio avranno più effetto sulla vita quotidiana delle persone, e perché?',
+      en: 'In your view, which measures of the budget law will have the greatest effect on people’s daily lives, and why?',
+    },
+    links: [
+      { label: { it: 'ANSA: via libera definitivo del Senato alla manovra con 107 sì, è legge (29/12)', en: 'ANSA: final Senate approval of the budget law with 107 yes, it is law (29/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/topnews/2026/12/29/via-libera-definitivo-del-senato-alla-manovra-con-107-si-e-legge_5e8ce1b1-1164-4623-850f-76079a657959.html' },
+      { label: { it: 'ANSA: la manovra è legge, le reazioni (29/12)', en: 'ANSA: the budget law is law, the reactions (29/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/politica/2026/12/29/la-manovra-e-legge.-le-opposizioni-per-fortuna-e-lultima_418c238c-3917-4226-b0f5-fa4326e0ffeb.html' },
+      { label: { it: 'AGI: approvata la manovra, le principali misure (29/12)', en: 'AGI: budget law approved, the main measures (29/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/economia/news/2026-12-29/manovra-misure-40713518/' },
+      { label: { it: 'Adnkronos: manovra, dal Senato via libera definitivo con 107 sì (29/12)', en: 'Adnkronos: budget law, final Senate approval with 107 yes (29/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/politica/manovra-oggi-via-libera-definitivo_6ZhVliRH8Dgq8uH15I3qhq' },
+    ],
+    checked: '2026-12-30',
+  },
+  {
     id: '2026-12-29-manovra-fiducia-senato',
     date: '2026-12-29',
     area: { it: 'Legge di bilancio', en: 'Budget law' },

@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-30', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sull’approvazione definitiva della legge di bilancio al Senato il 29 dicembre (107 sì, 60 no; fiducia con 112 sì e 66 no), dalle fonti ANSA, AGI e Adnkronos del 29 dicembre. Sondaggi e schede dei partiti invariati.',
+      en: 'New topic of the day on the final approval of the budget law by the Senate on 29 December (107 yes, 60 no; confidence vote 112 yes, 66 no), from ANSA, AGI and Adnkronos reports of 29 December. Polls and party cards unchanged.',
+    },
+    link: `${REPORTS}2026-12-30.md`,
+  },
+  {
     date: '2026-12-29', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sulla questione di fiducia posta dal governo al Senato sulla legge di bilancio (voto di fiducia e voto finale attesi il 29 dicembre), dalle fonti ANSA e AGI del 28 dicembre e Adnkronos del 24 dicembre. Sondaggi e schede dei partiti invariati.',
