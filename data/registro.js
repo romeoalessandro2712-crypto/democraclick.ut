@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2026-12-31', kind: 'aggiornamento',
+    text: {
+      it: 'Sondaggi aggiornati alla Supermedia YouTrend/Agi del 30 dicembre (sondaggi dal 16 al 29 dicembre), come pubblicata da AGI il 30 dicembre: campo largo 45,3%, centrodestra 41,9%. In questa edizione le variazioni sono rispetto alla Supermedia di un anno fa (29 dicembre 2025). Nessun nuovo tema del giorno; schede dei partiti invariate.',
+      en: 'Polls updated to the YouTrend/Agi Supermedia of 30 December (polls from 16 to 29 December), as published by AGI on 30 December: campo largo 45.3%, centre-right 41.9%. In this release changes are versus the Supermedia of one year earlier (29 December 2025). No new topic of the day; party cards unchanged.',
+    },
+    link: `${REPORTS}2026-12-31.md`,
+  },
+  {
     date: '2026-12-30', kind: 'aggiornamento',
     text: {
       it: 'Nuovo tema del giorno sull’approvazione definitiva della legge di bilancio al Senato il 29 dicembre (107 sì, 60 no; fiducia con 112 sì e 66 no), dalle fonti ANSA, AGI e Adnkronos del 29 dicembre. Sondaggi e schede dei partiti invariati.',
