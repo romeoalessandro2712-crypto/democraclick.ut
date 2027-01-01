@@ -4,6 +4,14 @@
 const REPORTS = 'https://github.com/romeoalessandro2712-crypto/democraclick.ut/blob/main/automation/reports/';
 export const REGISTRO = [
   {
+    date: '2027-01-01', kind: 'aggiornamento',
+    text: {
+      it: 'Nuovo tema del giorno sul messaggio di fine anno del Presidente della Repubblica del 31 dicembre 2026, dal testo pubblicato dal Quirinale e dalle fonti ANSA, AGI e Adnkronos del 31 dicembre. Sondaggi invariati (nessuna nuova Supermedia dopo quella del 30 dicembre); schede dei partiti invariate.',
+      en: 'New topic of the day on the President of the Republic’s end-of-year message of 31 December 2026, from the text published by the Quirinale and from ANSA, AGI and Adnkronos of 31 December. Polls unchanged (no new Supermedia after the one of 30 December); party cards unchanged.',
+    },
+    link: `${REPORTS}2027-01-01.md`,
+  },
+  {
     date: '2026-12-31', kind: 'aggiornamento',
     text: {
       it: 'Sondaggi aggiornati alla Supermedia YouTrend/Agi del 30 dicembre (sondaggi dal 16 al 29 dicembre), come pubblicata da AGI il 30 dicembre: campo largo 45,3%, centrodestra 41,9%. In questa edizione le variazioni sono rispetto alla Supermedia di un anno fa (29 dicembre 2025). Nessun nuovo tema del giorno; schede dei partiti invariate.',

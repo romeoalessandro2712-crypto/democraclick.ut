@@ -9,6 +9,37 @@
 
 export const TOPICS = [
   {
+    id: '2027-01-01-messaggio-fine-anno-presidente',
+    date: '2027-01-01',
+    area: { it: 'Istituzioni', en: 'Institutions' },
+    title: {
+      it: 'Il messaggio di fine anno del Presidente della Repubblica: guerre, pace, giovani e Costituzione',
+      en: 'The President of the Republic’s end-of-year message: wars, peace, young people and the Constitution',
+    },
+    summary: {
+      it: 'Il 31 dicembre 2026 il Presidente della Repubblica Sergio Mattarella ha rivolto agli italiani il tradizionale messaggio di fine anno, il cui testo è pubblicato dal Quirinale. ANSA, AGI e Adnkronos ne hanno riportato i passaggi principali: la situazione internazionale e le guerre, la pace e la libertà, un appello ai giovani e un richiamo alla Costituzione.',
+      en: 'On 31 December 2026 the President of the Republic, Sergio Mattarella, delivered the traditional end-of-year message to Italians; its text is published by the Quirinale. ANSA, AGI and Adnkronos reported its main passages: the international situation and wars, peace and freedom, an appeal to young people and a reference to the Constitution.',
+    },
+    points: [
+      { it: 'Secondo il testo pubblicato dal Quirinale, Mattarella ha detto: “Attraversiamo un tempo di guerre, che si vanno accumulando l’una sull’altra” e “L’ordine internazionale rischia di andare in frantumi”, con un riferimento “alla politica delle cannoniere e a forme di nuovo colonialismo”.', en: 'According to the text published by the Quirinale, Mattarella said: “We are going through a time of wars, piling up one on top of another” and “The international order risks falling apart”, with a reference “to gunboat politics and forms of new colonialism” (quotes translated from Italian).' },
+      { it: 'Sulla pace, secondo il testo del Quirinale: “La pace è il primo diritto dei popoli”; “Non va confusa con il vassallaggio”; “La libertà non si riceve in dono”.', en: 'On peace, according to the Quirinale text: “Peace is the first right of peoples”; “It must not be confused with vassalage”; “Freedom is not received as a gift” (quotes translated from Italian).' },
+      { it: 'Rivolgendosi ai giovani, secondo il testo del Quirinale, Mattarella ha detto: “Il mondo ha bisogno delle vostre irripetibili personalità”.', en: 'Addressing young people, according to the Quirinale text, Mattarella said: “The world needs your unrepeatable personalities” (quote translated from Italian).' },
+      { it: 'Secondo il testo del Quirinale, Mattarella ha richiamato la Costituzione: “Abbiamo una strada tracciata con puntualità dalla nostra Costituzione”, alla quale hanno lavorato i Padri Costituenti “giusto ottanta anni fa”.', en: 'According to the Quirinale text, Mattarella referred to the Constitution: “We have a path precisely laid out by our Constitution”, on which the Founding Fathers worked “exactly eighty years ago” (quotes translated from Italian).' },
+      { it: 'Secondo ANSA, la presidente del Consiglio Giorgia Meloni ha telefonato al Presidente per esprimere “l’apprezzamento, personale e del Governo, per il messaggio di fine anno”, e il ministro degli Esteri Antonio Tajani (Forza Italia) ha dichiarato: “Condividiamo e accogliamo l’alto richiamo del Presidente Mattarella alla libertà e alla pace”. Sempre secondo ANSA, la segretaria del PD Elly Schlein ha detto che il Presidente “ci consegna il suo discorso di fine anno come bussola per l’anno che comincia” e il presidente del M5S Giuseppe Conte: “Accogliamo con grande fiducia il messaggio del Presidente della Repubblica”.', en: 'According to ANSA, Prime Minister Giorgia Meloni phoned the President to express “her personal appreciation and that of the Government for the end-of-year message”, and Foreign Minister Antonio Tajani (Forza Italia) said: “We share and welcome President Mattarella’s high call for freedom and peace”. Also according to ANSA, PD secretary Elly Schlein said the President “gives us his end-of-year speech as a compass for the year that is beginning”, and M5S president Giuseppe Conte said: “We welcome the message of the President of the Republic with great confidence” (quotes translated from Italian).' },
+    ],
+    question: {
+      it: 'Secondo te, quali temi del messaggio di fine anno del Presidente della Repubblica riguardano più da vicino l’Italia nel 2027, e perché?',
+      en: 'In your view, which themes of the President of the Republic’s end-of-year message concern Italy most closely in 2027, and why?',
+    },
+    links: [
+      { label: { it: 'Quirinale: testo del messaggio di fine anno del Presidente Mattarella (31/12)', en: 'Quirinale: text of President Mattarella’s end-of-year message (31/12, in Italian)' }, host: 'www.quirinale.it', url: 'https://www.quirinale.it/it/discorso/messaggio-fine-anno-presidente-repubblica-sergio-mattarella-26' },
+      { label: { it: 'ANSA: il messaggio di fine anno di Mattarella e le reazioni (31/12)', en: 'ANSA: Mattarella’s end-of-year message and the reactions (31/12, in Italian)' }, host: 'www.ansa.it', url: 'https://www.ansa.it/sito/notizie/politica/2026/12/31/mattarella-non-dimentichiamo-chi-soffre-chi-e-solo-chi-non-puo_d851b6a1-4175-44dd-b6d4-e6a8e8ccd298.html' },
+      { label: { it: 'AGI: i passaggi del messaggio di fine anno di Mattarella (31/12)', en: 'AGI: passages of Mattarella’s end-of-year message (31/12, in Italian)' }, host: 'www.agi.it', url: 'https://www.agi.it/politica/news/2026-12-31/mattarella-messaggio-fine-anno-40756859/' },
+      { label: { it: 'Adnkronos: il discorso di fine anno di Mattarella (31/12)', en: 'Adnkronos: Mattarella’s end-of-year speech (31/12, in Italian)' }, host: 'www.adnkronos.com', url: 'https://www.adnkronos.com/politica/sergio-mattarella-discorso-quirinale-oggi_6prcF20yosBttdGH5N5BQQ' },
+    ],
+    checked: '2027-01-01',
+  },
+  {
     id: '2026-12-30-manovra-approvata-senato',
     date: '2026-12-30',
     area: { it: 'Legge di bilancio', en: 'Budget law' },
